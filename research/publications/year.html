@@ -8,11 +8,13 @@
     <link rel="stylesheet" href="/css/style.css" type="text/css" media="all">
     <link rel="stylesheet" href="/css/design-system.css" type="text/css" media="all">
     <link rel="stylesheet" href="/css/common-header.css" type="text/css" media="all">
+    <link rel="stylesheet" href="/css/profiles-common.css" type="text/css" media="all">
     <link rel="stylesheet" href="/css/publications.css" type="text/css" media="all">
     <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800" type="text/css">
     <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Montserrat:400,700" type="text/css">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+    <script src="/js/profile-utils.js"></script>
     <script src="/js/apply.js"></script>
 </head>
 <body>
@@ -22,12 +24,16 @@
             <p class="page-back-link"><a href="/research/publications.html">Back to Publications</a></p>
             <h1 class="title">PUBLICATIONS OF <span id="publication-year"></span></h1>
             <p class="underline1"></p>
-            <ul class="publication-feed" id="year-publications">
-                <li class="publication-empty">Loading publications&hellip;</li>
-            </ul>
-            <h2 class="publications-block-title">OTHER YEARS</h2>
-            <p class="underline1"></p>
-            <ul class="publication-years" id="other-years"></ul>
+            <section class="profile-section publications-block">
+                <h3 class="profile-section-heading">Publications</h3>
+                <ul class="profile-papers" id="year-publications">
+                    <li class="publication-empty">Loading publications&hellip;</li>
+                </ul>
+            </section>
+            <section class="profile-section publications-block">
+                <h3 class="profile-section-heading">Other Years</h3>
+                <ul class="publication-years" id="other-years"></ul>
+            </section>
         </div>
     </main>
     <div id="cta-contact"></div>
@@ -36,32 +42,6 @@
     <script>
     (async function () {
         const requestedYear = new URL(location.href).searchParams.get('y');
-
-        function addPaper(paper, parent) {
-            const li = document.createElement('li');
-            li.className = 'publication-item';
-            const titleNode = document.createElement(paper.url ? 'a' : 'span');
-            titleNode.className = 'publication-title';
-            titleNode.textContent = paper.title || paper.bibcode || '(untitled)';
-            if (paper.url) {
-                titleNode.href = paper.url;
-                titleNode.target = '_blank';
-                titleNode.rel = 'noopener';
-            }
-            li.appendChild(titleNode);
-            const meta = document.createElement('p');
-            meta.className = 'publication-meta';
-            meta.textContent = [paper.year, paper.journal].filter(Boolean).join(' · ');
-            if (meta.textContent) li.appendChild(meta);
-            if (Array.isArray(paper.member_names) && paper.member_names.length) {
-                const members = document.createElement('p');
-                members.className = 'publication-members';
-                members.textContent = 'CTA member' + (paper.member_names.length === 1 ? '' : 's')
-                    + ': ' + paper.member_names.join(', ');
-                li.appendChild(members);
-            }
-            parent.appendChild(li);
-        }
 
         async function loadPartial(selector, url) {
             try {
@@ -83,8 +63,7 @@
             const publications = jsyaml.load(await response.text()) || [];
             document.getElementById('publication-year').textContent = year;
             const list = document.getElementById('year-publications');
-            list.innerHTML = '';
-            (Array.isArray(publications) ? publications : []).forEach(p => addPaper(p, list));
+            ProfileUtils.renderPaperList(publications, list);
             if (!list.children.length) list.innerHTML = '<li class="publication-empty">No publication data available.</li>';
 
             const otherYears = document.getElementById('other-years');

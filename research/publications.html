@@ -9,12 +9,14 @@
     <link rel="stylesheet" href="/css/style.css" type="text/css" media="all">
     <link rel="stylesheet" href="/css/design-system.css" type="text/css" media="all">
     <link rel="stylesheet" href="/css/common-header.css" type="text/css" media="all">
+    <link rel="stylesheet" href="/css/profiles-common.css" type="text/css" media="all">
     <link rel="stylesheet" href="/css/publications.css" type="text/css" media="all">
     <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800" type="text/css">
     <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Montserrat:400,700" type="text/css">
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+    <script src="/js/profile-utils.js"></script>
     <script src="/js/apply.js"></script>
 </head>
 <body>
@@ -40,17 +42,15 @@
                 The following lists may not be complete.
             </p>
 
-            <section class="publications-block" aria-labelledby="recent-heading">
-                <h2 id="recent-heading">Recent Publications</h2>
-                <p class="underline1"></p>
-                <ul class="publication-feed" id="recent-publications">
+            <section class="profile-section publications-block" aria-labelledby="recent-heading">
+                <h3 class="profile-section-heading" id="recent-heading">Recent Publications</h3>
+                <ul class="profile-papers" id="recent-publications">
                     <li class="publication-empty">Loading publications&hellip;</li>
                 </ul>
             </section>
 
-            <section class="publications-block" aria-labelledby="years-heading">
-                <h2 id="years-heading">Publications by Year</h2>
-                <p class="underline1"></p>
+            <section class="profile-section publications-block" aria-labelledby="years-heading">
+                <h3 class="profile-section-heading" id="years-heading">Publications by Year</h3>
                 <ul class="publication-years" id="publication-years"></ul>
             </section>
         </div>
@@ -67,35 +67,6 @@
 
         function text(value, fallback = '') {
             return value === null || value === undefined || value === '' ? fallback : String(value);
-        }
-
-        function addPaper(paper, parent) {
-            const li = document.createElement('li');
-            li.className = 'publication-item';
-            const title = paper.title || paper.bibcode || '(untitled)';
-            const titleNode = document.createElement(paper.url ? 'a' : 'span');
-            titleNode.className = 'publication-title';
-            titleNode.textContent = title;
-            if (paper.url) {
-                titleNode.href = paper.url;
-                titleNode.target = '_blank';
-                titleNode.rel = 'noopener';
-            }
-            li.appendChild(titleNode);
-
-            const meta = document.createElement('p');
-            meta.className = 'publication-meta';
-            meta.textContent = [text(paper.year), text(paper.journal)].filter(Boolean).join(' · ');
-            if (meta.textContent) li.appendChild(meta);
-
-            if (Array.isArray(paper.member_names) && paper.member_names.length) {
-                const members = document.createElement('p');
-                members.className = 'publication-members';
-                members.textContent = 'CTA member' + (paper.member_names.length === 1 ? '' : 's')
-                    + ': ' + paper.member_names.join(', ');
-                li.appendChild(members);
-            }
-            parent.appendChild(li);
         }
 
         function renderYears(years) {
@@ -120,8 +91,7 @@
             const yearsData = yearsResponse.ok ? jsyaml.load(await yearsResponse.text()) || {} : {};
             const years = Array.isArray(yearsData.years) ? yearsData.years.map(year => ({ year })) : [];
             const recent = document.getElementById('recent-publications');
-            recent.innerHTML = '';
-            (Array.isArray(recentData) ? recentData : []).forEach(p => addPaper(p, recent));
+            ProfileUtils.renderPaperList(recentData, recent);
             if (!recent.children.length) recent.innerHTML = '<li class="publication-empty">No publication data available.</li>';
             renderYears(years);
         } catch (error) {
