@@ -225,7 +225,7 @@
 	        const roleSrc     = retired ? person.former_role     : person.role;
 	        const divisionSrc = retired ? person.former_division : person.division;
 	        const roleText     = roleSrc && String(roleSrc).trim() ? roleSrc : '';
-	        const divisionText = divisionSrc && String(divisionSrc).trim() ? divisionSrc : '';
+        const divisionText = divisionSrc && String(divisionSrc).trim() ? divisionSrc : '';
 	        // Interests list (preferred) or fallback to `focus`
 	        let interestsText = '';
 	        if (Array.isArray(person.interests) && person.interests.length) {
@@ -274,8 +274,8 @@
 	                    roleText
 	                        ? el('div', { class: 'staff-role' }, roleText)
 	                        : null,
-	                    divisionText
-	                        ? el('div', { class: 'staff-division' }, divisionText)
+                    divisionText
+                        ? el('div', { class: 'staff-division' }, divisionText)
 	                        : null,
 	                    interestsText
 	                        ? el('p', { class: 'staff-interests' }, interestsText)

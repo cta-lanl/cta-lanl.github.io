@@ -118,15 +118,13 @@
 		document.title = `${displayName}&mdash;CTA Profile`;
 		document.getElementById('profile-name').textContent = displayName;
 
-		// Rank line: role · group · At LANL since YYYY [+ badge].
-		// Display the full division name only; group codes are kept in the data
-		// but never shown.
+        // Rank line: role · division · At LANL since YYYY [+ badge].
 		const rankEl = document.getElementById('profile-rank');
 		const escapeHtml = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-		const groupSrc = (divSrc && String(divSrc).trim()) || '';
+        const groupSrc = (divSrc && String(divSrc).trim()) || '';
 		const rankParts = [];
 		if (roleSrc && String(roleSrc).trim()) rankParts.push(String(roleSrc).trim());
-		if (groupSrc) rankParts.push(groupSrc);
+        if (groupSrc) rankParts.push(groupSrc);
 		if (person.year_joined && String(person.year_joined).trim()) {
 			rankParts.push('since ' + String(person.year_joined).trim());
 		}

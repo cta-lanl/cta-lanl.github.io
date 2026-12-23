@@ -1,3 +1,28 @@
+- bibcode: 2026arXiv261034423B
+  title: 'Constraining Nuclear Matter from Finite Nuclei: the Ab Initio Perspective'
+  authors:
+  - Bonaiti, Francesca
+  - Bacca, Sonia
+  - Tews, Ingo
+  author_count: 3
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261034423B/abstract
+
+- bibcode: 2026PhLB..88140908C
+  title: Quantum Monte Carlo calculations of light nuclei with fully propagated theoretical uncertainties
+  authors:
+  - Curry, Ryan
+  - Hebeler, Kai
+  - Gandolfi, Stefano
+  - Gezerlis, Alexandros
+  - Schwenk, Achim
+  - Somasundaram, Rahul
+  author_count: 7
+  year: '2026'
+  journal: Physics Letters B
+  url: https://ui.adsabs.harvard.edu/abs/2026PhLB..88140908C/abstract
+
 - bibcode: 2026arXiv260920799Y
   title: Parametric Neural Quantum States for Nuclear Physics
   authors:
@@ -39,32 +64,3 @@
   year: '2026'
   journal: Classical and Quantum Gravity
   url: https://ui.adsabs.harvard.edu/abs/2026CQGra..43e5015R/abstract
-
-- bibcode: 2026EPJA...62...22M
-  title: The nucleardatapy toolkit for simple access to experimental nuclear data, astrophysical observations, and theoretical
-    predictions
-  authors:
-  - Margueron, Jérôme
-  - Drischler, Christian
-  - Dutra, Mariana
-  - Gandolfi, Stefano
-  - Gezerlis, Alexandros
-  - Grams, Guilherme
-  author_count: 13
-  year: '2026'
-  journal: European Physical Journal A
-  url: https://ui.adsabs.harvard.edu/abs/2026EPJA...62...22M/abstract
-
-- bibcode: 2026arXiv260105999A
-  title: Constraining Hamiltonians from chiral effective field theory with neutron-star data
-  authors:
-  - Armstrong, Cassandra L.
-  - Reed, Brendan T.
-  - Plohr, Tate
-  - Rose, Henrik
-  - De, Soumi
-  - Somasundaram, Rahul
-  author_count: 7
-  year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260105999A/abstract

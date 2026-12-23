@@ -2,7 +2,7 @@
   university: New Mexico Institute of Mining and Technology
   role: Undergraduate
   division: Theoretical Design
-  group_code: XTD
+  group_code: XTD-DO
   focus: Nucelosynthesis, neutron stars, and supernovae
   card_image: "/students/images/2018/timothy-araujo.jpg"
 
@@ -26,7 +26,7 @@
   university: University of Nebraska-Lincoln
   role: Graduate
   division: 
-  group_code: Codesign Summer School
+  group_code: null
   focus: Mathematical fluid dynamics, atmospheric and ocean flow, data assimilation and parameter recovery
   card_image: "/students/images/2019/elizabeth-carlson.jpg"
 
@@ -42,7 +42,7 @@
   university: Ohio State University
   role: Undergraduate
   division: Theoretical Design
-  group_code: XTD
+  group_code: XTD-DO
   focus: Solar calibration, stellar interior structure & evolution, stellar mass loss, helioseismology
   card_image: "/students/images/2018/ebraheem-farag.jpg"
 
@@ -66,7 +66,7 @@
   university: University of Wyoming
   role: Graduate
   division: 
-  group_code: Codesign Summer School
+  group_code: null
   focus: Stochastic Modeling, Tubulent Combustion, HPC
   card_image: "/students/images/2019/vasu-jaganath.jpg"
 
@@ -90,7 +90,7 @@
   university: Newcastle University
   role: Graduate
   division: 
-  group_code: Codesign Summer School
+  group_code: null
   focus: Stellar astrophysics
   card_image: "/students/images/2019/rathish-previn.jpg"
 

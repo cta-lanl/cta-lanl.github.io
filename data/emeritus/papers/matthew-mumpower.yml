@@ -1,19 +1,5 @@
-- bibcode: 2026arXiv260805476Y
-  title: TITAN mass measurements of neutron-rich Cs, Ba and r-process lanthanide abundances
-  authors:
-  - Yeh, T.-H.
-  - Cardona, J. D.
-  - Wang, Y.
-  - Ash, J.
-  - Ashrafkhani, B.
-  - Belosovic, I.
-  author_count: 29
-  year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260805476Y/abstract
-
-- bibcode: 2026arXiv260701228A
-  title: Beta-Particle Transport and Thermalization in Kilonova Ejecta with Detailed Atomic Microphysics
+- bibcode: 2027MNRAS.554g2207A
+  title: Beta-particle transport and thermalization in kilonova ejecta with detailed atomic microphysics
   authors:
   - Andalman, Zachary L.
   - Fryer, Christopher L.
@@ -21,40 +7,40 @@
   - Mumpower, Matthew R.
   - Wollaeger, Ryan T.
   author_count: 5
+  year: '2027'
+  journal: Monthly Notices of the Royal Astronomical Society
+  url: https://ui.adsabs.harvard.edu/abs/2027MNRAS.554g2207A/abstract
+
+- bibcode: 2026ApJ..1013..222L
+  title: Machine Learning β-decay Half-lives and Their Application to r-process Observables
+  authors:
+  - Li, Mengke
+  - Wang, Flora
+  - Engel, Jonathan
+  - Mumpower, Matthew
+  - Surman, Rebecca
+  - Vassh, Nicole
+  author_count: 6
+  year: '2026'
+  journal: The Astrophysical Journal
+  url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1013..222L/abstract
+
+- bibcode: 2026arXiv261126534R
+  title: Outflow Properties from a Broad Range of GR$ν$RMHD Stellar-Mass Black Hole Accretion Disks
+  authors:
+  - Ristić, Marko
+  - Miller, Jonah M.
+  - O'Shaughnessy, Richard
+  - Mumpower, Matthew R.
+  - Fontes, Christopher J.
+  - Fryer, Chris L.
+  author_count: 7
   year: '2026'
   journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260701228A/abstract
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261126534R/abstract
 
-- bibcode: 2026Natur.655..875R
-  title: Magnetic character of the low-energy enhancement in <SUP>70</SUP>Zn
-  authors:
-  - Ronning, E. K.
-  - Richard, A. L.
-  - Liddick, S. N.
-  - Spyrou, A.
-  - Ringle, R.
-  - Arora, H.
-  author_count: 43
-  year: '2026'
-  journal: Nature
-  url: https://ui.adsabs.harvard.edu/abs/2026Natur.655..875R/abstract
-
-- bibcode: 2026AAS...24832603B
-  title: 'The MAMBO CubeSat Mission: A New Investigation of the MeV Cosmic Gamma-Ray Background'
-  authors:
-  - Bloser, Peter
-  - Vestrand, W.
-  - Fryer, Chris
-  - Hungerford, Aimee
-  - Mumpower, Matthew
-  - Ajello, Marco
-  author_count: 10
-  year: '2026'
-  journal: American Astronomical Society Meeting Abstracts
-  url: https://ui.adsabs.harvard.edu/abs/2026AAS...24832603B/abstract
-
-- bibcode: 2026arXiv260604491K
-  title: 'NuGNN: a Graph Neural Network for Nuclear Reaction Network Equations'
+- bibcode: 2026ApJS..287...34K
+  title: 'NuGNN: A Graph Neural Network for Nuclear Reaction Network Equations'
   authors:
   - Kim, C. H.
   - Chae, K. Y.
@@ -63,5 +49,18 @@
   - Smith, M. S.
   author_count: 5
   year: '2026'
+  journal: The Astrophysical Journal Supplement Series
+  url: https://ui.adsabs.harvard.edu/abs/2026ApJS..287...34K/abstract
+
+- bibcode: 2026arXiv261136702R
+  title: Kilonova Signatures of Nuclear Mass Model and Composition Variations
+  authors:
+  - Ross, Alex
+  - Imai, Andrew
+  - Ristić, Marko
+  - Mumpower, Matthew R.
+  - Wollaeger, Ryan
+  author_count: 5
+  year: '2026'
   journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260604491K/abstract
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261136702R/abstract

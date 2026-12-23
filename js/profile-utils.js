@@ -265,6 +265,239 @@ const ProfileUtils = (function() {
         }
     }
 
+    const TEX_SYMBOLS = {
+        alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', epsilon: 'ε', varepsilon: 'ε',
+        zeta: 'ζ', eta: 'η', theta: 'θ', iota: 'ι', kappa: 'κ', lambda: 'λ', mu: 'μ',
+        nu: 'ν', xi: 'ξ', pi: 'π', rho: 'ρ', sigma: 'σ', tau: 'τ', upsilon: 'υ',
+        phi: 'φ', varphi: 'φ', chi: 'χ', psi: 'ψ', omega: 'ω',
+        Gamma: 'Γ', Delta: 'Δ', Theta: 'Θ', Lambda: 'Λ', Xi: 'Ξ', Pi: 'Π',
+        Sigma: 'Σ', Upsilon: 'Υ', Phi: 'Φ', Psi: 'Ψ', Omega: 'Ω',
+        sim: '∼', approx: '≈', simeq: '≃', lesssim: '≲', gtrsim: '≳', propto: '∝',
+        le: '≤', leq: '≤', ge: '≥', geq: '≥', ll: '≪', gg: '≫', neq: '≠', ne: '≠',
+        pm: '±', mp: '∓', times: '×', cdot: '·', to: '→', rightarrow: '→',
+        leftarrow: '←', leftrightarrow: '↔', infty: '∞', prime: '′', circ: '°',
+        odot: '⊙', sun: '☉', star: '⋆', ell: 'ℓ', hbar: 'ħ', partial: '∂',
+        nabla: '∇', degree: '°', AA: 'Å', langle: '⟨', rangle: '⟩',
+        ',': '\u2009', ';': ' ', ':': ' ', ' ': ' ', '!': '', '%': '%', '&': '&',
+        '#': '#', _: '_', '{': '{', '}': '}', '$': '$'
+    };
+    const TEX_TEXT_COMMANDS = new Set([
+        'text', 'mathrm', 'rm', 'mathit', 'it', 'mathbf', 'bf', 'mathsf', 'mathcal',
+        'textrm', 'textit', 'textbf', 'operatorname', 'mbox', 'boldsymbol', 'bm'
+    ]);
+    const ACCENTS = {
+        '\\oline': '\u0304', '\\overline': '\u0304', '\\bar': '\u0304',
+        '\u0304': '\u0304', '¯': '\u0304', '‾': '\u0304', '_': '\u0304', '\u0305': '\u0304',
+        '→': '\u20D7', '->': '\u20D7', '⃗': '\u20D7',
+        '^': '\u0302', 'ˆ': '\u0302', '~': '\u0303', '˜': '\u0303',
+        '.': '\u0307', '˙': '\u0307', '..': '\u0308', '¨': '\u0308'
+    };
+
+    function _el(tag, children) {
+        const node = document.createElement(tag);
+        children.forEach(c => node.appendChild(c));
+        return node;
+    }
+
+    function _radical(children) {
+        const wrap = document.createElement('span');
+        wrap.appendChild(document.createTextNode('√'));
+        wrap.appendChild(_el('span', children)).className = 'paper-radicand';
+        return wrap;
+    }
+
+    // Mini LaTeX-to-DOM converter for the math found in ADS titles.
+    function _texToNodes(tex) {
+        let i = 0;
+        const src = String(tex);
+
+        function readGroup() {
+            // Assumes src[i] === '{'
+            i++;
+            const nodes = parseUntil('}');
+            i++;
+            return nodes;
+        }
+
+        function readArg() {
+            while (src[i] === ' ') i++;
+            if (src[i] === '{') return readGroup();
+            if (src[i] === '\\') return readCommand();
+            if (i < src.length) return [document.createTextNode(src[i++])];
+            return [];
+        }
+
+        function readCommand() {
+            i++; // skip backslash
+            let name = '';
+            if (/[A-Za-z]/.test(src[i] || '')) {
+                while (/[A-Za-z]/.test(src[i] || '')) name += src[i++];
+            } else if (i < src.length) {
+                name = src[i++];
+            }
+            if (TEX_TEXT_COMMANDS.has(name)) return src[i] === '{' || src[i] === ' ' ? readArg() : [];
+            if (name === 'sqrt') return [_radical(readArg())];
+            if (name === 'frac') {
+                const num = readArg();
+                const den = readArg();
+                return [...num, document.createTextNode('/'), ...den];
+            }
+            if (name === 'bar' || name === 'overline') {
+                const nodes = readArg();
+                return [document.createTextNode(_flatText(nodes).replace(/(.)/gu, '$1\u0304'))];
+            }
+            if (name === 'vec') {
+                return [document.createTextNode(_flatText(readArg()) + '\u20D7')];
+            }
+            if (name === 'left' || name === 'right' || name === 'big' || name === 'Big') return [];
+            if (Object.prototype.hasOwnProperty.call(TEX_SYMBOLS, name)) {
+                return [document.createTextNode(TEX_SYMBOLS[name])];
+            }
+            return [document.createTextNode(name)];
+        }
+
+        function parseUntil(stop) {
+            const out = [];
+            while (i < src.length && src[i] !== stop) {
+                const ch = src[i];
+                if (ch === '\\') out.push(...readCommand());
+                else if (ch === '{') out.push(...readGroup());
+                else if (ch === '^' || ch === '_') {
+                    i++;
+                    out.push(_el(ch === '^' ? 'sup' : 'sub', readArg()));
+                } else if (ch === '~') { out.push(document.createTextNode('\u00A0')); i++; }
+                else if (ch === '$') i++;
+                else { out.push(document.createTextNode(ch)); i++; }
+            }
+            return out;
+        }
+
+        return parseUntil(null);
+    }
+
+    function _flatText(nodes) {
+        return nodes.map(n => n.textContent).join('');
+    }
+
+    // Plain text: $...$ segments are LaTeX; bare \commands outside them map to symbols.
+    function _textToNodes(text) {
+        const out = [];
+        String(text).split('$').forEach((segment, index) => {
+            if (!segment) return;
+            if (index % 2 === 1) {
+                out.push(..._texToNodes(segment));
+            } else {
+                const plain = segment.replace(/\\([A-Za-z]+)/g, (m, name) =>
+                    Object.prototype.hasOwnProperty.call(TEX_SYMBOLS, name) ? TEX_SYMBOLS[name] : name)
+                    .replace(/\s?->\s?/g, ' → ').replace(/\( → /g, '(→ ');
+                out.push(document.createTextNode(plain));
+            }
+        });
+        return out;
+    }
+
+    function _mathOperator(text) {
+        const t = text.trim();
+        if (t === '->' || t === '-&gt;') return '→';
+        if (t === '-') return '−';
+        return text;
+    }
+
+    // Convert one parsed title node (HTML/MathML/JATS markup) into safe DOM nodes.
+    function _convertTitleNode(node) {
+        if (node.nodeType === Node.TEXT_NODE) return _textToNodes(node.nodeValue);
+        if (node.nodeType !== Node.ELEMENT_NODE) return [];
+
+        const name = node.localName.toLowerCase().replace(/^(mml|m|jats):/, '');
+        const kids = Array.from(node.childNodes).filter(c =>
+            c.nodeType === Node.ELEMENT_NODE || (c.nodeType === Node.TEXT_NODE));
+        const elems = Array.from(node.children);
+        const conv = n => (n ? _convertTitleNode(n) : []);
+        const all = () => kids.flatMap(_convertTitleNode);
+
+        switch (name) {
+            case 'sup': case 'sub': case 'i': case 'em': case 'b': case 'strong':
+                return [_el(name, all())];
+            case 'annotation': case 'annotation-xml': case 'none': case 'mprescripts':
+                return [];
+            case 'br':
+                return [document.createTextNode(' ')];
+            case 'tex-math':
+                return _texToNodes(node.textContent);
+            case 'mi': case 'mn': case 'mtext': case 'ms':
+                return [document.createTextNode(node.textContent)];
+            case 'mo':
+                return [document.createTextNode(_mathOperator(node.textContent))];
+            case 'mspace':
+                return [document.createTextNode('\u2009')];
+            case 'msup':
+                return [...conv(elems[0]), _el('sup', conv(elems[1]))];
+            case 'msub': case 'munder':
+                return [...conv(elems[0]), _el('sub', conv(elems[1]))];
+            case 'msubsup': case 'munderover':
+                return [...conv(elems[0]), _el('sub', conv(elems[1])), _el('sup', conv(elems[2]))];
+            case 'mover': {
+                const accent = (elems[1] ? elems[1].textContent : '').trim();
+                const mark = ACCENTS[accent];
+                if (mark) {
+                    const base = conv(elems[0]);
+                    const text = _flatText(base);
+                    if ([...text].length <= 1) return [document.createTextNode(text + mark)];
+                    const last = base[base.length - 1];
+                    if (last && last.nodeType === Node.TEXT_NODE) last.nodeValue += mark;
+                    return base;
+                }
+                return [...conv(elems[0]), _el('sup', conv(elems[1]))];
+            }
+            case 'msqrt':
+                return [_radical(all())];
+            case 'mroot':
+                return [_el('sup', conv(elems[1])), _radical(conv(elems[0]))];
+            case 'mfrac':
+                return [...conv(elems[0]), document.createTextNode('/'), ...conv(elems[1])];
+            case 'mmultiscripts': {
+                const split = elems.findIndex(e => /mprescripts$/i.test(e.localName));
+                // ADS often drops <mprescripts/> for isotopes (e.g. Sn + 132); treat a lone
+                // numeric script as a mass number placed before the symbol.
+                if (split === -1 && elems.length === 2 && /^\s*\d+\s*$/.test(elems[1].textContent)) {
+                    return [_el('sup', conv(elems[1])), ...conv(elems[0])];
+                }
+                const post = split === -1 ? elems.slice(1) : elems.slice(1, split);
+                const pre = split === -1 ? [] : elems.slice(split + 1);
+                const scripts = list => {
+                    const out = [];
+                    for (let k = 0; k < list.length; k += 2) {
+                        const sub = conv(list[k]);
+                        const sup = conv(list[k + 1]);
+                        if (_flatText(sub).trim()) out.push(_el('sub', sub));
+                        if (_flatText(sup).trim()) out.push(_el('sup', sup));
+                    }
+                    return out;
+                };
+                return [...scripts(pre), ...conv(elems[0]), ...scripts(post)];
+            }
+            default:
+                // inline-formula, math, mrow, mstyle, semantics, unknown tags: keep content only
+                return all();
+        }
+    }
+
+    /**
+     * Turn an ADS title (may contain <SUP>/<SUB>, MathML, JATS <inline-formula>,
+     * or $LaTeX$) into a DocumentFragment of plain text plus <sup>/<sub>/<i>/<b>.
+     * Never injects raw markup: every node is created from an allowlist.
+     */
+    function formatTitle(raw) {
+        const frag = document.createDocumentFragment();
+        if (raw === null || raw === undefined) return frag;
+        const doc = new DOMParser().parseFromString(`<div>${String(raw)}</div>`, 'text/html');
+        const root = doc.body.firstChild;
+        if (!root) return frag;
+        Array.from(root.childNodes).flatMap(_convertTitleNode).forEach(n => frag.appendChild(n));
+        frag.normalize();
+        return frag;
+    }
+
     /**
      * Render a single paper as <li class="paper-item"> using the same
      * DOM shape for ADS-fetched papers and form-curated selected pubs.
@@ -279,7 +512,7 @@ const ProfileUtils = (function() {
         if (typeof paper === 'string') {
             const span = document.createElement('span');
             span.className = 'paper-title';
-            span.textContent = paper;
+            span.appendChild(formatTitle(paper));
             li.appendChild(span);
             listEl.appendChild(li);
             return;
@@ -300,7 +533,7 @@ const ProfileUtils = (function() {
             titleNode = document.createElement('span');
         }
         titleNode.className = 'paper-title';
-        titleNode.textContent = title;
+        titleNode.appendChild(formatTitle(title));
         li.appendChild(titleNode);
 
         const meta = document.createElement('div');
@@ -321,7 +554,23 @@ const ProfileUtils = (function() {
             li.appendChild(meta);
         }
 
+        if (Array.isArray(paper.member_names) && paper.member_names.length) {
+            const members = document.createElement('div');
+            members.className = 'paper-members';
+            members.textContent = `CTA members: ${paper.member_names.join(', ')}`;
+            li.appendChild(members);
+        }
+
         listEl.appendChild(li);
+    }
+
+    /**
+     * Render a list of paper dicts into listEl with the shared paper-item shape.
+     */
+    function renderPaperList(papers, listEl) {
+        if (!listEl) return;
+        listEl.innerHTML = '';
+        (Array.isArray(papers) ? papers : []).forEach(p => _renderPaperItem(p, listEl));
     }
 
     /**
@@ -437,6 +686,8 @@ const ProfileUtils = (function() {
         showProfileNotFound,
         renderRecentPapers,
         renderSelectedPublications,
+        renderPaperList,
+        formatTitle,
         safeBioHtml
     };
 })();

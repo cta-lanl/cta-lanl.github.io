@@ -12,58 +12,58 @@
   journal: Physics of Plasmas
   url: https://ui.adsabs.harvard.edu/abs/2026PhPl...33c2703L/abstract
 
-- bibcode: 2025PhPl...32j2706P
-  title: First indirectly driven liquid-DT filled double shell implosions at the National Ignition Facility
+- bibcode: 2025APS..DPPNO08004
+  title: Machine Learned Surrogate for High-Z xRAGE Simulations
   authors:
-  - Palaniyappan, S.
-  - Loomis, E. N.
-  - Negussie, S. D.
-  - Sauppe, J. P.
-  - Scott, R. L.
-  - Robey, H. F.
-  author_count: 69
+  - Wolfe, Bradley
+  - Alvarado Alvarez, Mariana
+  - Batha, Steven
+  - Lester, Ryan
+  - Maginot, Peter
+  - McKerns, Michael
+  author_count: 8
   year: '2025'
-  journal: Physics of Plasmas
-  url: https://ui.adsabs.harvard.edu/abs/2025PhPl...32j2706P/abstract
+  journal: APS Division of Plasma Physics Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2025APS..DPPNO08004/abstract
 
-- bibcode: 2025ApJ...981..181B
-  title: Evaluating Short-warning Mitigation via Intentional Robust Disruption of a Hypothetical Impact of Asteroid 2023 NT1
+- bibcode: 2025APS..DPPZO08009
+  title: Pulse shaping with plastic ablators to overcome unique challenges with indirect-drive double shell inertial confinement
+    fusion
   authors:
-  - Bailey, Brin
-  - Cohen, Alexander N.
-  - Egan, Sasha
-  - Lubin, Philip
-  - Xu, Ruitao
-  - Boslough, Mark
-  author_count: 11
+  - Loomis, Eric
+  - Robey, Harry
+  - Rasmus, Alexander
+  - Sagert, Irina
+  - Sauppe, Joshua
+  author_count: 5
   year: '2025'
-  journal: The Astrophysical Journal
-  url: https://ui.adsabs.harvard.edu/abs/2025ApJ...981..181B/abstract
+  journal: APS Division of Plasma Physics Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2025APS..DPPZO08009/abstract
 
-- bibcode: 2024HEDP...5301156S
-  title: Double cylinder implosion experiments at the National Ignition Facility
+- bibcode: 2025APS..DPPZO08008
+  title: Measurements of inner shell pre-heat response in a double shell two-axis keyhole implosion
   authors:
-  - Sauppe, J. P.
-  - Sagert, I.
-  - Day, T. H.
-  - Flippo, K. A.
-  - Kline, J. L.
-  - Kot, L.
-  author_count: 9
-  year: '2024'
-  journal: High Energy Density Physics
-  url: https://ui.adsabs.harvard.edu/abs/2024HEDP...5301156S/abstract
+  - Rasmus, Alexander
+  - Loomis, Eric
+  - Robey, Harry
+  - Christiansen, Nikolaus
+  - Stringfield, Samuel
+  - Desjardins, Tiffany
+  author_count: 18
+  year: '2025'
+  journal: APS Division of Plasma Physics Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2025APS..DPPZO08008/abstract
 
-- bibcode: 2024PhPl...31k2704S
-  title: Beryllium-tungsten graded density inner shells in double shell capsules for improved hydrodynamic stability
+- bibcode: 2025APS..DPPNP13008
+  title: GPU-portable Hybrid-VPIC code for multiphysics simulations with kinetic ions
   authors:
-  - Stark, D. J.
-  - Loomis, E. N.
-  - Sauppe, J. P.
-  - Vazirani, N. N.
-  - Palaniyappan, S.
-  - Bradley, P. A.
-  author_count: 13
-  year: '2024'
-  journal: Physics of Plasmas
-  url: https://ui.adsabs.harvard.edu/abs/2024PhPl...31k2704S/abstract
+  - Le, Ari
+  - Stanier, Adam
+  - Chen, Guangye
+  - Tan, Nigel
+  - Wetherton, Blake
+  - Guo, Fan
+  author_count: 16
+  year: '2025'
+  journal: APS Division of Plasma Physics Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2025APS..DPPNP13008/abstract

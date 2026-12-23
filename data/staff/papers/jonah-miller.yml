@@ -1,45 +1,4 @@
-- bibcode: 2026ApJ..1007...92H
-  title: Investigating the Periodic X-Ray Behaviour in the Eclipsing AGN NGC 6814
-  authors:
-  - Hodd, T. O.
-  - Gallo, L. C.
-  - Gonzalez, A. G.
-  - Miller, J. M.
-  - Rogantini, D.
-  author_count: 5
-  year: '2026'
-  journal: The Astrophysical Journal
-  url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1007...92H/abstract
-
-- bibcode: 2026yCat..51700218M
-  title: 'VizieR Online Data Catalog: Radio light curve of WR112 from VLA &amp; ATCA (Monnier+, 2025)'
-  authors:
-  - Monnier, J. D.
-  - Han, Y.
-  - Corcoran, M. F.
-  - Bloot, S.
-  - Callingham, J. R.
-  - Danchi, W.
-  author_count: 20
-  year: '2026'
-  journal: VizieR Online Data Catalog
-  url: https://ui.adsabs.harvard.edu/abs/2026yCat..51700218M/abstract
-
-- bibcode: 2026ApJ..1003..193D
-  title: Multigroup Thermal Radiation Transport with Tensor Trains
-  authors:
-  - Deshpande, Aditya S.
-  - Mullen, Patrick D.
-  - Gorodetsky, Alex A.
-  - Dolence, Joshua C.
-  - Meyer, Chad D.
-  - Miller, Jonah M.
-  author_count: 7
-  year: '2026'
-  journal: The Astrophysical Journal
-  url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1003..193D/abstract
-
-- bibcode: 2026arXiv260608868K
+- bibcode: 2027AnPhy.49670850K
   title: Topological invariant responsible for the integer QHE and non-commutative geometry
   authors:
   - Kovyrshin, G.
@@ -48,20 +7,62 @@
   - Zubkov, M. A.
   - Zuevsky, A.
   author_count: 5
-  year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260608868K/abstract
+  year: '2027'
+  journal: Annals of Physics
+  url: https://ui.adsabs.harvard.edu/abs/2027AnPhy.49670850K/abstract
 
-- bibcode: 2026ApJ..1002L..24R
-  title: Kilonovae and Long-duration Gamma-Ray Bursts
+- bibcode: 2026arXiv261126534R
+  title: Outflow Properties from a Broad Range of GR$ν$RMHD Stellar-Mass Black Hole Accretion Disks
   authors:
   - Ristić, Marko
-  - Barker, Brandon L.
-  - Cupp, Samuel
-  - Gross, Axel
-  - Lloyd-Ronning, Nicole
-  - Korobkin, Oleg
-  author_count: 8
+  - Miller, Jonah M.
+  - O'Shaughnessy, Richard
+  - Mumpower, Matthew R.
+  - Fontes, Christopher J.
+  - Fryer, Chris L.
+  author_count: 7
   year: '2026'
-  journal: The Astrophysical Journal Letters
-  url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1002L..24R/abstract
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261126534R/abstract
+
+- bibcode: 2026arXiv261108410G
+  title: Tensor Networks for Block Adaptive Thermal Radiation Transport
+  authors:
+  - Gorodetsky, Alex A.
+  - Mullen, Patrick D.
+  - Deshpande, Aditya S.
+  - Dolence, Joshua C.
+  - Meyer, Chad D.
+  - Miller, Jonah M.
+  author_count: 7
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261108410G/abstract
+
+- bibcode: 2026PhRvD.114h3059U
+  title: Neutrino transport and flavor instabilities in a postmerger disk
+  authors:
+  - Urquilla, Erick
+  - Shankar, Swapnil
+  - Kundu, Debraj
+  - Froustey, Julien
+  - Richers, Sherwood
+  - Miller, Jonah M.
+  author_count: 9
+  year: '2026'
+  journal: Physical Review D
+  url: https://ui.adsabs.harvard.edu/abs/2026PhRvD.114h3059U/abstract
+
+- bibcode: 2026arXiv261004624P
+  title: Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems
+  authors:
+  - Pan, Yida
+  - Ashiq, Muhammad H.
+  - Jung, Chanyong
+  - Jia, Yixuan
+  - Miller, Jonah M.
+  - Qu, Qing
+  author_count: 7
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261004624P/abstract

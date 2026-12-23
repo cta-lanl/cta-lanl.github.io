@@ -12,6 +12,20 @@
   journal: arXiv e-prints
   url: https://ui.adsabs.harvard.edu/abs/2026arXiv260203621D/abstract
 
+- bibcode: 2026doe..soft..548D
+  title: lanl/riot
+  authors:
+  - Dolence, Josh
+  - Jones, Sam
+  - Meyer, Chad
+  - Miller, Jonah
+  - Mullen, Patrick
+  - Roberts, Luke
+  author_count: 6
+  year: '2026'
+  journal: U.S. Department of Energy (DOE) Software
+  url: https://ui.adsabs.harvard.edu/abs/2026doe..soft..548D/abstract
+
 - bibcode: 2023IIC....27a..16S
   title: The Future of HPC in Nuclear Security
   authors:
@@ -52,16 +66,3 @@
   year: '2019'
   journal: Supernovae
   url: https://ui.adsabs.harvard.edu/abs/2019supe.book...21B/abstract
-
-- bibcode: 2018SSRv..214...33B
-  title: Crucial Physical Dependencies of the Core-Collapse Supernova Mechanism
-  authors:
-  - Burrows, A.
-  - Vartanyan, D.
-  - Dolence, J. C.
-  - Skinner, M. A.
-  - Radice, D.
-  author_count: 5
-  year: '2018'
-  journal: Space Science Reviews
-  url: https://ui.adsabs.harvard.edu/abs/2018SSRv..214...33B/abstract

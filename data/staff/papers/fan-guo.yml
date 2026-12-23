@@ -1,70 +1,68 @@
-- bibcode: 2026AcAau.249..953Z
-  title: Numerical investigation of anchoring dynamics for stable attachment to rubble-pile asteroids
+- bibcode: 2027JPRS..243....1X
+  title: 'RAGeo: Residual-aware global representation learning for robust cross-view geo-localization'
   authors:
-  - Zhou, Shiming
-  - Yan, Shuo
-  - Zhang, He
-  - Zeng, Fuming
+  - Xue, Youyuan
   - Guo, Fan
-  - Ding, Jianzhong
-  author_count: 7
-  year: '2026'
-  journal: Acta Astronautica
-  url: https://ui.adsabs.harvard.edu/abs/2026AcAau.249..953Z/abstract
+  - Zou, Jiahua
+  - Tang, Jin
+  - Wu, Zhihu
+  author_count: 5
+  year: '2027'
+  journal: ISPRS Journal of Photogrammetry and Remote Sensing
+  url: https://ui.adsabs.harvard.edu/abs/2027JPRS..243....1X/abstract
 
-- bibcode: 2026MolPE.22308650G
-  title: Genomic insights into nematode microbiomes reveal novel endosymbionts Rickettsiella
+- bibcode: 2027ApJS..288....6H
+  title: '<SUP>3</SUP>He-rich Solar Energetic Particle Events at Solar Orbiter and L1: New Results from IMAP/CoDICE'
   authors:
+  - Hart, Samuel T.
+  - Desai, M. I.
+  - Ogasawara, K.
+  - Ho, G. C.
+  - Mason, G. M.
+  - Bučík, R.
+  author_count: 32
+  year: '2027'
+  journal: The Astrophysical Journal Supplement Series
+  url: https://ui.adsabs.harvard.edu/abs/2027ApJS..288....6H/abstract
+
+- bibcode: 2026ApJ..1012..210W
+  title: Direct Detection of Merged Interaction Regions in IBEX Data
+  authors:
+  - Walia, Nehpreet K.
+  - Reisenfeld, Daniel B.
+  - McComas, David J.
+  - Funsten, Herbert O.
+  - Noh, Sung Jun
+  - Zirnstein, Eric J.
+  author_count: 18
+  year: '2026'
+  journal: The Astrophysical Journal
+  url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1012..210W/abstract
+
+- bibcode: 2026MeScT..37X6104L
+  title: 'LSF-DETR: a lightweight scale-aware full-domain algorithm for aerial maritime small object detection'
+  authors:
+  - Liu, Kun
+  - Ye, Lanyan
   - Guo, Fan
-  - Fu, Weiqi
-  - Topalović, Olivera
-  - Zhang, Qi
-  - Li, Kemei
-  - Li, Hongmei
-  author_count: 7
+  - Liu, Junyu
+  - Guo, Chengyu
+  author_count: 5
   year: '2026'
-  journal: Molecular Phylogenetics and Evolution
-  url: https://ui.adsabs.harvard.edu/abs/2026MolPE.22308650G/abstract
+  journal: Measurement Science and Technology
+  url: https://ui.adsabs.harvard.edu/abs/2026MeScT..37X6104L/abstract
 
-- bibcode: 2026Txcn..28109203L
-  title: Corrigendum to 'Cyclosporine A protects against wasp venom-induced rhabdomyolysis in rats by inhibiting the CypD-mPTP
-    pathway' [Toxicon 281 (2026) 109187]
+- bibcode: 2026PhRvL.137y1802A
+  title: Observation of Pair Production of Longitudinally Polarized <inline-formula><mml:math><mml:mi>Z</mml:mi></mml:math></inline-formula>
+    Bosons in Four-Lepton Final State with the ATLAS Detector
   authors:
-  - Li, S.
-  - Deng, F.
-  - Yang, C.
-  - Liu, S.
-  - Zhou, J.
-  - Guo, F.
-  author_count: 8
+  - Aad, G.
+  - Aakvaag, E.
+  - Abbott, B.
+  - Abdelhameed, S.
+  - Abeling, K.
+  - Abicht, N. J.
+  author_count: 2840
   year: '2026'
-  journal: Toxicon
-  url: https://ui.adsabs.harvard.edu/abs/2026Txcn..28109203L/abstract
-
-- bibcode: 2026PlBio..28.1949G
-  title: Decoupling low phytic acid from growth penalties by targeting PHR1/PHL1 in Arabidopsis
-  authors:
-  - Ge, S.
-  - Chen, K.
-  - Guo, F.
-  - Xiao, M.
-  - Lv, Q.
-  - An, G.--Y.
-  author_count: 8
-  year: '2026'
-  journal: Plant Biology
-  url: https://ui.adsabs.harvard.edu/abs/2026PlBio..28.1949G/abstract
-
-- bibcode: 2026SPD....5720602X
-  title: Particle Acceleration by Supra-arcade Downflows in a Solar Flare
-  authors:
-  - Xie, Xiaoyan
-  - Yu, Sijie
-  - Li, Xiaocan
-  - Wei, Yuqian
-  - Chen, Bin
-  - Guo, Fan
-  author_count: 9
-  year: '2026'
-  journal: AAS/Solar Physics Division Meeting
-  url: https://ui.adsabs.harvard.edu/abs/2026SPD....5720602X/abstract
+  journal: Physical Review Letters
+  url: https://ui.adsabs.harvard.edu/abs/2026PhRvL.137y1802A/abstract

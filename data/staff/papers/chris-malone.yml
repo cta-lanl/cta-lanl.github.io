@@ -1,3 +1,31 @@
+- bibcode: 2026arXiv261106609G
+  title: New Neutron Polarizabilities from Deuterium Compton Scattering at HI$γ$S
+  authors:
+  - Godagama, D.
+  - Ahmed, M. W.
+  - Crowe, B.
+  - Feldman, G.
+  - Friesen, F.
+  - Gao, H.
+  author_count: 22
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261106609G/abstract
+
+- bibcode: 2026zndo..21751932A
+  title: 'AMReX-Astro/Microphysics: Release 26.08'
+  authors:
+  - AMReX-Astro Microphysics Team
+  - Bhargava, Khanak
+  - Bishop, Abigail
+  - Chen, Zhi
+  - Fan, Doreen
+  - Fields, Carl E.
+  author_count: 18
+  year: '2026'
+  journal: Zenodo
+  url: https://ui.adsabs.harvard.edu/abs/2026zndo..21751932A/abstract
+
 - bibcode: 2026arXiv260806466A
   title: 'AMReX-Astrophysics Microphysics: A set of microphysics routines for astrophysical simulation codes based on the
     AMReX library'
@@ -41,32 +69,3 @@
   year: '2025'
   journal: Journal of High Energy Physics
   url: https://ui.adsabs.harvard.edu/abs/2025JHEP...12..143T/abstract
-
-- bibcode: 2025zndo..15782721A
-  title: 'AMReX-Astro/Microphysics: Release 25.07'
-  authors:
-  - AMReX-Astro Microphysics Development Team
-  - Bishop, Abigail
-  - Fields, Carl E.
-  - Chen, Zhi
-  - Harpole, Alice
-  - Jacobs, Adam M.
-  author_count: 15
-  year: '2025'
-  journal: Zenodo
-  url: https://ui.adsabs.harvard.edu/abs/2025zndo..15782721A/abstract
-
-- bibcode: 2025JHEP...05..159T
-  title: 'Erratum to: Search for tt̄H/A→tt̄tt̄ production in the multilepton final state in proton-proton collisions at s
-    = 13 TeV with the ATLAS detector'
-  authors:
-  - The Atlas Collaboration
-  - Aad, G.
-  - Abbott, B.
-  - Abbott, D. C.
-  - Abeling, K.
-  - Abidi, S. H.
-  author_count: 2862
-  year: '2025'
-  journal: Journal of High Energy Physics
-  url: https://ui.adsabs.harvard.edu/abs/2025JHEP...05..159T/abstract

@@ -12,6 +12,19 @@
   journal: Society for Astronomical Sciences Annual Symposium
   url: https://ui.adsabs.harvard.edu/abs/2026SASS...45..139G/abstract
 
+- bibcode: 2026csss.confE.247P
+  title: What can mass loss observations and models tell us about the properties of mass-losing AGB stars?
+  authors:
+  - Prager, Henry
+  - Willson, Lee Anne
+  - Guzik, Joyce
+  - Creech-Eakman, Michelle
+  - Wang, Qian
+  author_count: 5
+  year: '2026'
+  journal: 23rd Cambridge Workshop on Cool Stars, Stellar Systems, and the Sun
+  url: https://ui.adsabs.harvard.edu/abs/2026csss.confE.247P/abstract
+
 - bibcode: 2026arXiv260302421G
   title: Alpha Cygni Variables as Seen from the Transiting Exoplanet Survey Satellite
   authors:
@@ -49,17 +62,3 @@
   year: '2025'
   journal: AGU Fall Meeting Abstracts
   url: https://ui.adsabs.harvard.edu/abs/2025AGUFMNH23B.048V/abstract
-
-- bibcode: 2025A&A...698A.304S
-  title: 'Convective shells in the interior of Cepheid variable stars: Overshooting models based on hydrodynamic simulations'
-  authors:
-  - Stuck, M.
-  - Pratt, J.
-  - Baraffe, I.
-  - Guzik, J. A.
-  - Dethero, M.-G.
-  - Vlaykov, D. G.
-  author_count: 8
-  year: '2025'
-  journal: Astronomy and Astrophysics
-  url: https://ui.adsabs.harvard.edu/abs/2025A&A...698A.304S/abstract

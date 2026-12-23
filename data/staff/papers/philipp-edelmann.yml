@@ -1,3 +1,17 @@
+- bibcode: 2026OJAp....971923L
+  title: 'Phlegethon: a fully compressible magnetohydrodynamic code for simulations in stellar astrophysics'
+  authors:
+  - Leidi, G.
+  - Holas, A.
+  - Vitovsky, K.
+  - Rizzuti, F.
+  - Roy, A.
+  - Reichert, J.
+  author_count: 15
+  year: '2026'
+  journal: The Open Journal of Astrophysics
+  url: https://ui.adsabs.harvard.edu/abs/2026OJAp....971923L/abstract
+
 - bibcode: 2026JOSS...11.9333B
   title: 'FleCSI: Flexible Computational Science Infrastructure'
   authors:
@@ -11,20 +25,6 @@
   year: '2026'
   journal: The Journal of Open Source Software
   url: https://ui.adsabs.harvard.edu/abs/2026JOSS...11.9333B/abstract
-
-- bibcode: 2026arXiv260412672L
-  title: 'Phlegethon: a fully compressible magnetohydrodynamic code for simulations in stellar astrophysics'
-  authors:
-  - Leidi, G.
-  - Holas, A.
-  - Vitovsky, K.
-  - Rizzuti, F.
-  - Roy, A.
-  - Reichert, J.
-  author_count: 14
-  year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260412672L/abstract
 
 - bibcode: 2026doe..soft...17E
   title: hymera

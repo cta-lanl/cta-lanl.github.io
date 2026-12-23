@@ -275,6 +275,25 @@
     line-height: 1.4;
 }
 
+.profile-papers .paper-members {
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 1px;
+    line-height: 1.4;
+}
+
+.profile-papers .paper-title sup,
+.profile-papers .paper-title sub {
+    font-size: 70%;
+    line-height: 0;
+}
+
+.profile-papers .paper-radicand {
+    border-top: 1px solid currentColor;
+    padding-top: 1px;
+}
+
 /* ===== Slice 2.5 redesign primitives ===== */
 
 /* Full-width header (name + meta line) above the two-column grid */

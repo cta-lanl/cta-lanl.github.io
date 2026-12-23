@@ -1,7 +1,7 @@
 - slug: brandon-barker
   university: null
   role: Postdoc
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   group_code: CAI-2
   focus: null
   card_image: /postdocs/images/2025/brandon-barker.jpg
@@ -10,7 +10,7 @@
   university: null
   role: Postdoc
   division: Theoretical Design
-  group_code: XTD
+  group_code: XTD-DO
   focus: null
   card_image: /postdocs/images/2025/madeline-marshall.jpg
 
@@ -25,7 +25,7 @@
 - slug: makana-silva
   university: null
   role: Postdoc
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   group_code: CAI-2
   focus: null
   card_image: /postdocs/images/2026/makana-silva.png
@@ -40,5 +40,10 @@
 
 - slug: martin-krivos
   university: Charles University, Prague
-  division: Physics Division
+  division: Physics
   card_image: /postdocs/images/2026/martin-krivos.jpg
+
+- slug: johnny-dorigo-jones
+  university: University of Colorado Boulder
+  division: Analytics, Intelligence & Technology
+  group_code: A-1

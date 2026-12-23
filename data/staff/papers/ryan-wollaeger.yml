@@ -1,5 +1,5 @@
-- bibcode: 2026arXiv260701228A
-  title: Beta-Particle Transport and Thermalization in Kilonova Ejecta with Detailed Atomic Microphysics
+- bibcode: 2027MNRAS.554g2207A
+  title: Beta-particle transport and thermalization in kilonova ejecta with detailed atomic microphysics
   authors:
   - Andalman, Zachary L.
   - Fryer, Christopher L.
@@ -7,9 +7,36 @@
   - Mumpower, Matthew R.
   - Wollaeger, Ryan T.
   author_count: 5
+  year: '2027'
+  journal: Monthly Notices of the Royal Astronomical Society
+  url: https://ui.adsabs.harvard.edu/abs/2027MNRAS.554g2207A/abstract
+
+- bibcode: 2026arXiv261126534R
+  title: Outflow Properties from a Broad Range of GR$ν$RMHD Stellar-Mass Black Hole Accretion Disks
+  authors:
+  - Ristić, Marko
+  - Miller, Jonah M.
+  - O'Shaughnessy, Richard
+  - Mumpower, Matthew R.
+  - Fontes, Christopher J.
+  - Fryer, Chris L.
+  author_count: 7
   year: '2026'
   journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260701228A/abstract
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261126534R/abstract
+
+- bibcode: 2026arXiv261136702R
+  title: Kilonova Signatures of Nuclear Mass Model and Composition Variations
+  authors:
+  - Ross, Alex
+  - Imai, Andrew
+  - Ristić, Marko
+  - Mumpower, Matthew R.
+  - Wollaeger, Ryan
+  author_count: 5
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261136702R/abstract
 
 - bibcode: 2026ApJ..1003...89F
   title: A Comparison of Three Neodymium Atomic Data Sets for Kilonova Modeling
@@ -39,30 +66,3 @@
   year: '2026'
   journal: Physical Review Research
   url: https://ui.adsabs.harvard.edu/abs/2026PhRvR...8b3117R/abstract
-
-- bibcode: 2026JQSRT.35409866W
-  title: Asymptotic constraints for 1D planar grey photon diffusion from linear transport with special-relativistic effects
-  authors:
-  - Wollaeger, Ryan T.
-  - Morel, Jim E.
-  - Long, Kendra P.
-  - Cleveland, Mathew A.
-  - Lowrie, Robert B.
-  author_count: 5
-  year: '2026'
-  journal: Journal of Quantitative Spectroscopy and Radiative Transfer
-  url: https://ui.adsabs.harvard.edu/abs/2026JQSRT.35409866W/abstract
-
-- bibcode: 2026arXiv260203621D
-  title: A Method for Thermal Radiation Transport Using Backward Characteristic Tracing
-  authors:
-  - Dolence, J. C.
-  - Hammer, H. R.
-  - Park, H.
-  - Prather, B.
-  - Ryan, B. R.
-  - Wollaeger, R. T.
-  author_count: 6
-  year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260203621D/abstract

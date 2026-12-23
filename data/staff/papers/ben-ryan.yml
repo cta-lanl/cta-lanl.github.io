@@ -1,3 +1,18 @@
+- bibcode: 2026SuScT..39j5010A
+  title: Characterization of aluminum microwave SQUID multiplexers for CE<inline-formula> <mml:math><mml:mrow><mml:mi>ν</mml:mi></mml:mrow></mml:math></inline-formula>NS
+    detection
+  authors:
+  - Amidei, J.
+  - Armatol, A.
+  - Augier, C.
+  - Bailly-Salins, L.
+  - Baulieu, G.
+  - Bergé, L.
+  author_count: 95
+  year: '2026'
+  journal: Superconductor Science Technology
+  url: https://ui.adsabs.harvard.edu/abs/2026SuScT..39j5010A/abstract
+
 - bibcode: 2026epsc.confE.150B
   title: Status of the RICOCHET experiment at the ILL
   authors:
@@ -48,15 +63,3 @@
   year: '2025'
   journal: Australian Forestry
   url: https://ui.adsabs.harvard.edu/abs/2025AuFor..88...89R/abstract
-
-- bibcode: 2024doe..soft..350R
-  title: artemis
-  authors:
-  - Ryan, Ben
-  - Dempsey, Adam M.
-  - Li, Shengtai
-  - Mullen, Patrick
-  author_count: 4
-  year: '2024'
-  journal: U.S. Department of Energy (DOE) Software
-  url: https://ui.adsabs.harvard.edu/abs/2024doe..soft..350R/abstract

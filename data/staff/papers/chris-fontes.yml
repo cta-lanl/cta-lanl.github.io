@@ -1,33 +1,5 @@
-- bibcode: 2026RScI...97h5202W
-  title: Expanded higher energy channel for the National Ignition Facility's soft x-ray opacity spectrometer (OpSpec)
-  authors:
-  - Wallace, M. S.
-  - Heeter, R. F.
-  - Opachich, Y. P.
-  - Peterson, A. E.
-  - Dutra, E. C.
-  - Cho, P.
-  author_count: 17
-  year: '2026'
-  journal: Review of Scientific Instruments
-  url: https://ui.adsabs.harvard.edu/abs/2026RScI...97h5202W/abstract
-
-- bibcode: 2026AAS...24810605G
-  title: Examining Line-Shape Models in DB White Dwarf Atmospheres
-  authors:
-  - Gomez, Thomas
-  - Hobbs, Bryce
-  - Bray, Igor
-  - Fursa, Dmitry
-  - Fontes, Christopher
-  - Zammit, Mark
-  author_count: 7
-  year: '2026'
-  journal: American Astronomical Society Meeting Abstracts
-  url: https://ui.adsabs.harvard.edu/abs/2026AAS...24810605G/abstract
-
-- bibcode: 2026arXiv260701228A
-  title: Beta-Particle Transport and Thermalization in Kilonova Ejecta with Detailed Atomic Microphysics
+- bibcode: 2027MNRAS.554g2207A
+  title: Beta-particle transport and thermalization in kilonova ejecta with detailed atomic microphysics
   authors:
   - Andalman, Zachary L.
   - Fryer, Christopher L.
@@ -35,33 +7,62 @@
   - Mumpower, Matthew R.
   - Wollaeger, Ryan T.
   author_count: 5
-  year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260701228A/abstract
+  year: '2027'
+  journal: Monthly Notices of the Royal Astronomical Society
+  url: https://ui.adsabs.harvard.edu/abs/2027MNRAS.554g2207A/abstract
 
-- bibcode: 2026AAS...24830310G
-  title: How Exchange Interactions Change the Broadening in DB White Dwarf Atmospheres
+- bibcode: 2026A&A...716A..73V
+  title: Solar models using OPLIB monochromatic opacities
   authors:
-  - Gomez, Thomas
-  - Hobbs, Bryce
-  - Bray, Igor
-  - Fursa, Dmitry
-  - Fontes, Christopher
-  - Zammit, Mark
+  - Vidal, M.
+  - Deal, M.
+  - Richard, O.
+  - Lebreton, Y.
+  - Wang, J.
+  - Colgan, J.
   author_count: 7
   year: '2026'
-  journal: American Astronomical Society Meeting Abstracts
-  url: https://ui.adsabs.harvard.edu/abs/2026AAS...24830310G/abstract
+  journal: Astronomy and Astrophysics
+  url: https://ui.adsabs.harvard.edu/abs/2026A&A...716A..73V/abstract
 
-- bibcode: 2026AAS...24811603G
-  title: Using XRISM to Spectroscopically Determine Neutron Star Masses and Radii
+- bibcode: 2026PhPl...33k3301C
+  title: AlMg transmission measurements on the National Ignition Facility with novel uncertainty quantification method for
+    point-projection geometry
   authors:
-  - Gomez, Thomas
-  - Zammit, Mark
-  - Fontes, Christopher
-  - Bray, Igor
-  - White, Jackson
+  - Cho, P. B.
+  - Heeter, R. F.
+  - Hohenberger, M.
+  - Mayes, D. C.
+  - Hobbs, B. A.
+  - Nagayama, T.
+  author_count: 16
+  year: '2026'
+  journal: Physics of Plasmas
+  url: https://ui.adsabs.harvard.edu/abs/2026PhPl...33k3301C/abstract
+
+- bibcode: 2026arXiv261126534R
+  title: Outflow Properties from a Broad Range of GR$ν$RMHD Stellar-Mass Black Hole Accretion Disks
+  authors:
+  - Ristić, Marko
+  - Miller, Jonah M.
+  - O'Shaughnessy, Richard
+  - Mumpower, Matthew R.
+  - Fontes, Christopher J.
+  - Fryer, Chris L.
+  author_count: 7
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261126534R/abstract
+
+- bibcode: 2026PhRvD.114h3018F
+  title: Effects of magnetically driven shocks on nucleosynthesis and kilonovae from neutron star mergers
+  authors:
+  - Feng, Yuan
+  - Korobkin, Oleg
+  - Most, Elias R.
+  - Smith, Ananda F.
+  - Fontes, Christopher J.
   author_count: 5
   year: '2026'
-  journal: American Astronomical Society Meeting Abstracts
-  url: https://ui.adsabs.harvard.edu/abs/2026AAS...24811603G/abstract
+  journal: Physical Review D
+  url: https://ui.adsabs.harvard.edu/abs/2026PhRvD.114h3018F/abstract

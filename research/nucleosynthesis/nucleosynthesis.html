@@ -201,7 +201,7 @@
 			});
 			const leadershipText = titles.join(' · ');
 			const roleText = person.role && String(person.role).trim() ? person.role : '';
-			const divisionText = person.division && String(person.division).trim() ? person.division : '';
+            const divisionText = person.division && String(person.division).trim() ? person.division : '';
 			let interestsText = '';
 			if (Array.isArray(person.interests) && person.interests.length) {
 				interestsText = person.interests.map(s => String(s).trim()).filter(Boolean).join(', ');
@@ -228,7 +228,7 @@
 						el('h4', {}, name),
 						leadershipText ? el('div', { class: 'staff-leadership' }, leadershipText) : null,
 						roleText ? el('div', { class: 'staff-role' }, roleText) : null,
-						divisionText ? el('div', { class: 'staff-division' }, divisionText) : null,
+                        divisionText ? el('div', { class: 'staff-division' }, divisionText) : null,
 						interestsText ? el('p', { class: 'staff-interests' }, interestsText) : null,
 						emailNode
 					])

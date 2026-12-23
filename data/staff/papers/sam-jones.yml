@@ -1,3 +1,17 @@
+- bibcode: 2027CoPhC.33110483J
+  title: Implementation and verification of toroidal resistive wall boundary conditions in the PIXIE3D MHD code using a boundary
+    integral method
+  authors:
+  - Jones, S. W.
+  - Chacón, L.
+  - Hamilton, J.
+  - Barnes, D. C.
+  - Yagüe-López, A.
+  author_count: 5
+  year: '2027'
+  journal: Computer Physics Communications
+  url: https://ui.adsabs.harvard.edu/abs/2027CoPhC.33110483J/abstract
+
 - bibcode: 2026ApJ..1003L...2B
   title: 'Production of Heavy α-Elements and <SUP>44</SUP>Ti in Cas A: Comparison to Abundances from 1D Core-collapse Supernova
     Models and Evidence for Carbon─Oxygen Shell Mergers'
@@ -52,16 +66,3 @@
   year: '2023'
   journal: The Astrophysical Journal Supplement Series
   url: https://ui.adsabs.harvard.edu/abs/2023ApJS..268....8K/abstract
-
-- bibcode: 2023PhPl...30g2503C
-  title: Modeling and simulation of lithium transport and radiation in diverted Pi3 plasmas
-  authors:
-  - Carbajal, L.
-  - Jones, S.
-  - Reynolds, M.
-  - Seifollahi Moghadam, Z.
-  - Mossman, A.
-  author_count: 5
-  year: '2023'
-  journal: Physics of Plasmas
-  url: https://ui.adsabs.harvard.edu/abs/2023PhPl...30g2503C/abstract
