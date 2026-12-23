@@ -37,6 +37,20 @@
   journal: Physical Review D
   url: https://ui.adsabs.harvard.edu/abs/2026PhRvD.114h3018F/abstract
 
+- bibcode: 2026ApJ..1003...89F
+  title: A Comparison of Three Neodymium Atomic Data Sets for Kilonova Modeling
+  authors:
+  - Fontes, Christopher J.
+  - Vieira, Nicholas
+  - Fryer, Chris L.
+  - Kathirgamaraju, Adithan
+  - Korobkin, Oleg
+  - Ristić, Marko
+  author_count: 7
+  year: '2026'
+  journal: The Astrophysical Journal
+  url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1003...89F/abstract
+
 - bibcode: 2026ApJ..1002L..24R
   title: Kilonovae and Long-duration Gamma-Ray Bursts
   authors:
@@ -50,18 +64,3 @@
   year: '2026'
   journal: The Astrophysical Journal Letters
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1002L..24R/abstract
-
-- bibcode: 2026PhRvR...8b3117R
-  title: Joint electromagnetic and gravitational wave inference of binary neutron star merger GW170817 using forward-modeling
-    ejecta predictions
-  authors:
-  - Ristić, Marko
-  - O'Shaughnessy, Richard
-  - Wagner, Kate
-  - Fontes, Christopher J.
-  - Fryer, Chris L.
-  - Korobkin, Oleg
-  author_count: 8
-  year: '2026'
-  journal: Physical Review Research
-  url: https://ui.adsabs.harvard.edu/abs/2026PhRvR...8b3117R/abstract

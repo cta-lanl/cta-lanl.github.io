@@ -39,6 +39,20 @@
   journal: arXiv e-prints
   url: https://ui.adsabs.harvard.edu/abs/2026arXiv261108410G/abstract
 
+- bibcode: 2026PhRvD.114h3059U
+  title: Neutrino transport and flavor instabilities in a postmerger disk
+  authors:
+  - Urquilla, Erick
+  - Shankar, Swapnil
+  - Kundu, Debraj
+  - Froustey, Julien
+  - Richers, Sherwood
+  - Miller, Jonah M.
+  author_count: 9
+  year: '2026'
+  journal: Physical Review D
+  url: https://ui.adsabs.harvard.edu/abs/2026PhRvD.114h3059U/abstract
+
 - bibcode: 2026arXiv261004624P
   title: Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems
   authors:
@@ -52,16 +66,3 @@
   year: '2026'
   journal: arXiv e-prints
   url: https://ui.adsabs.harvard.edu/abs/2026arXiv261004624P/abstract
-
-- bibcode: 2026ApJ..1010...32H
-  title: Resolving Structure within the Iron Line Profile of Serpens X-1 with XRISM and NuSTAR
-  authors:
-  - Hall, H.
-  - Ludlam, R. M.
-  - Cackett, E.
-  - Miller, J. M.
-  - García, J. A.
-  author_count: 5
-  year: '2026'
-  journal: The Astrophysical Journal
-  url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1010...32H/abstract

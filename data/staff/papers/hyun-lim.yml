@@ -40,6 +40,21 @@
   journal: Radiation Physics and Chemistry
   url: https://ui.adsabs.harvard.edu/abs/2027RaPC..25014308B/abstract
 
+- bibcode: 2026EPJC...86.1447A
+  title: Dijet invariant mass of charged-particle jets in pp and p-Pb collisions at <inline-formula><mml:math><mml:mrow><mml:msqrt><mml:msub><mml:mi>s</mml:mi><mml:mtext>NN</mml:mtext></mml:msub></mml:msqrt><mml:mo>=</mml:mo><mml:mn>5.02</mml:mn></mml:mrow></mml:math></inline-formula>
+    TeV
+  authors:
+  - Alice Collaboration
+  - Abdallah, D. A. H.
+  - Abualrob, I. J.
+  - Acharya, S.
+  - Agarwal, K.
+  - Rinella, G. Aglieri
+  author_count: 1012
+  year: '2026'
+  journal: European Physical Journal C
+  url: https://ui.adsabs.harvard.edu/abs/2026EPJC...86.1447A/abstract
+
 - bibcode: 2026PhRvD.114k2005A
   title: Probing flavor effects in the QCD parton shower using <inline-formula><mml:math><mml:msup><mml:mi>D</mml:mi><mml:mn>0</mml:mn></mml:msup></mml:math></inline-formula>-tagged
     jet angularities in proton-proton collisions at <inline-formula><mml:math><mml:mrow><mml:msqrt><mml:mrow><mml:mi>s</mml:mi></mml:mrow></mml:msqrt><mml:mo>=</mml:mo><mml:mn>5.02</mml:mn><mml:mtext>
@@ -55,17 +70,3 @@
   year: '2026'
   journal: Physical Review D
   url: https://ui.adsabs.harvard.edu/abs/2026PhRvD.114k2005A/abstract
-
-- bibcode: 2026PhLB..88341123A
-  title: Search for <SUP>7</SUP>Li solar axion with Li<SUB>2</SUB>MoO<SUB>4</SUB> detectors in the AMoRE-I experiment
-  authors:
-  - Agrawal, A.
-  - Alenkov, V. V.
-  - Aryal, P.
-  - Beyer, J.
-  - Bhandari, B.
-  - Boiko, R. S.
-  author_count: 110
-  year: '2026'
-  journal: Physics Letters B
-  url: https://ui.adsabs.harvard.edu/abs/2026PhLB..88341123A/abstract

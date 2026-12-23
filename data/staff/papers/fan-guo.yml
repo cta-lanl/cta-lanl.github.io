@@ -39,25 +39,22 @@
   journal: The Astrophysical Journal
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1012..210W/abstract
 
-- bibcode: 2026PhRvL.137w2301A
-  title: Observation of Position-Dependent Modifications of Nuclear Parton Distributions in Photonuclear <inline-formula><mml:math><mml:mrow><mml:mi>Pb</mml:mi><mml:mo>+</mml:mo><mml:mi>Pb</mml:mi></mml:mrow></mml:math></inline-formula>
-    Collisions with the ATLAS Detector
+- bibcode: 2026MeScT..37X6104L
+  title: 'LSF-DETR: a lightweight scale-aware full-domain algorithm for aerial maritime small object detection'
   authors:
-  - Aad, G.
-  - Aakvaag, E.
-  - Abbott, B.
-  - Abdelhameed, S.
-  - Abeling, K.
-  - Abicht, N. J.
-  author_count: 2875
+  - Liu, Kun
+  - Ye, Lanyan
+  - Guo, Fan
+  - Liu, Junyu
+  - Guo, Chengyu
+  author_count: 5
   year: '2026'
-  journal: Physical Review Letters
-  url: https://ui.adsabs.harvard.edu/abs/2026PhRvL.137w2301A/abstract
+  journal: Measurement Science and Technology
+  url: https://ui.adsabs.harvard.edu/abs/2026MeScT..37X6104L/abstract
 
-- bibcode: 2026PhRvL.137x1801A
-  title: Search for <inline-formula><mml:math><mml:mi>H</mml:mi><mml:mo>-&gt;</mml:mo><mml:mi>c</mml:mi><mml:mover><mml:mi>c</mml:mi><mml:mo>̄</mml:mo></mml:mover></mml:math></inline-formula>
-    and Measurement of <inline-formula><mml:math><mml:mrow><mml:mi>H</mml:mi><mml:mo>-&gt;</mml:mo><mml:mi>b</mml:mi><mml:mover><mml:mrow><mml:mi>b</mml:mi></mml:mrow><mml:mrow><mml:mo>̄</mml:mo></mml:mrow></mml:mover></mml:mrow></mml:math></inline-formula>
-    in Vector-Boson Fusion Production with the ATLAS Detector
+- bibcode: 2026PhRvL.137y1802A
+  title: Observation of Pair Production of Longitudinally Polarized <inline-formula><mml:math><mml:mi>Z</mml:mi></mml:math></inline-formula>
+    Bosons in Four-Lepton Final State with the ATLAS Detector
   authors:
   - Aad, G.
   - Aakvaag, E.
@@ -65,7 +62,7 @@
   - Abdelhameed, S.
   - Abeling, K.
   - Abicht, N. J.
-  author_count: 2820
+  author_count: 2840
   year: '2026'
   journal: Physical Review Letters
-  url: https://ui.adsabs.harvard.edu/abs/2026PhRvL.137x1801A/abstract
+  url: https://ui.adsabs.harvard.edu/abs/2026PhRvL.137y1802A/abstract
