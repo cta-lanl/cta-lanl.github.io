@@ -557,7 +557,7 @@ const ProfileUtils = (function() {
         if (Array.isArray(paper.member_names) && paper.member_names.length) {
             const members = document.createElement('div');
             members.className = 'paper-members';
-            members.textContent = `CTA: ${paper.member_names.join(', ')}`;
+            members.textContent = `CTA members: ${paper.member_names.join(', ')}`;
             li.appendChild(members);
         }
 
