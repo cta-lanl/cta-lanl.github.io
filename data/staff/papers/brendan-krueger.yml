@@ -1,3 +1,16 @@
+- bibcode: 2026arXiv261236032A
+  title: Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates
+  authors:
+  - Aktar, Shamminuj
+  - White, Alexander J.
+  - Jayakumar, Abhijith
+  - Krueger, Brendan K.
+  - Eidenbenz, Stephan
+  author_count: 5
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261236032A/abstract
+
 - bibcode: 2026JOSS...11.9333B
   title: 'FleCSI: Flexible Computational Science Infrastructure'
   authors:
@@ -50,15 +63,3 @@
   year: '2018'
   journal: Monthly Notices of the Royal Astronomical Society
   url: https://ui.adsabs.harvard.edu/abs/2018MNRAS.480..261K/abstract
-
-- bibcode: 2017sf2a.conf..133K
-  title: 'The development of neutrino-driven convection in core-collapse supernovae: 2D vs 3D'
-  authors:
-  - Kazeroni, R.
-  - Krueger, B. K.
-  - Guilet, J.
-  - Foglizzo, T.
-  author_count: 4
-  year: '2017'
-  journal: 'SF2A-2017: Proceedings of the Annual meeting of the French Society of Astronomy and Astrophysics'
-  url: https://ui.adsabs.harvard.edu/abs/2017sf2a.conf..133K/abstract

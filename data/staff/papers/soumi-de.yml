@@ -1,16 +1,30 @@
-- bibcode: 2026arXiv260904553B
-  title: X-ray photoelectron spectroscopy of Ar and Kr clusters formed in He nanodroplets
+- bibcode: 2026arXiv261037972O
+  title: Application of PDE emulators for a multi-material, multi-physics simulation problem
   authors:
-  - Blaj, N. S.
-  - Scheel, N.
-  - Rajni, R.
-  - Lægdsmand, A. Ø.
-  - Sadasivan, J.
-  - De, S.
-  author_count: 10
+  - Oyen, Diane
+  - Jones, Morgan
+  - Kathirgamaraju, Adithan
+  - Bucker Siddik, Abu
+  - Most, Alexander
+  - Schodt, David
+  author_count: 22
   year: '2026'
   journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260904553B/abstract
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261037972O/abstract
+
+- bibcode: 2026arXiv261002088F
+  title: A comprehensive simulation framework for multi-modal kilonova observations from all-sky surveys
+  authors:
+  - Fontinele Nunes, Felipe
+  - Toivonen, Andrew
+  - Taiyebah, Farhana
+  - Lupin-Jimenez, Leonard
+  - Callis, Skylar
+  - Kulkarni, Malhar
+  author_count: 8
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261002088F/abstract
 
 - bibcode: 2026PhLB..88040771A
   title: Constraining Hamiltonians from chiral effective field theory with neutron-star data
@@ -26,6 +40,20 @@
   journal: Physics Letters B
   url: https://ui.adsabs.harvard.edu/abs/2026PhLB..88040771A/abstract
 
+- bibcode: 2026arXiv260904553B
+  title: X-ray photoelectron spectroscopy of Ar and Kr clusters formed in He nanodroplets
+  authors:
+  - Blaj, N. S.
+  - Scheel, N.
+  - Rajni, R.
+  - Lægdsmand, A. Ø.
+  - Sadasivan, J.
+  - De, S.
+  author_count: 10
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260904553B/abstract
+
 - bibcode: 2026DIB....6713012K
   title: The high explosives &amp; affected targets (HEAT) dataset
   authors:
@@ -39,28 +67,3 @@
   year: '2026'
   journal: Data in Brief
   url: https://ui.adsabs.harvard.edu/abs/2026DIB....6713012K/abstract
-
-- bibcode: 2026InJPh.100.3077D
-  title: Geometrical origin of growth of matter perturbations in Finslerian background
-  authors:
-  - De, S. S.
-  - Rahaman, Farook
-  - Mapdar, Antara
-  author_count: 3
-  year: '2026'
-  journal: Indian Journal of Physics
-  url: https://ui.adsabs.harvard.edu/abs/2026InJPh.100.3077D/abstract
-
-- bibcode: 2026arXiv260630886T
-  title: Multipolar Magnetic-Field Inference for PSR J0740+6620 with Neural-Network-Accelerated NICER Pulse-Profile Modeling
-  authors:
-  - Taiyebah, Farhana
-  - Kalapotharakos, Constantinos
-  - Olmschenk, Greg
-  - Wallace, Wendy F.
-  - De, Soumi
-  - Bucker Siddik, Abu
-  author_count: 9
-  year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260630886T/abstract

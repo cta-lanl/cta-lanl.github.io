@@ -1,18 +1,30 @@
-- bibcode: 2026ApJ..1003...89F
-  title: A Comparison of Three Neodymium Atomic Data Sets for Kilonova Modeling
+- bibcode: 2027NIMPA109372011N
+  title: Material identification using multi-modal intrinsic radiation
   authors:
-  - Fontes, Christopher J.
-  - Vieira, Nicholas
-  - Fryer, Chris L.
-  - Kathirgamaraju, Adithan
+  - Nguyen, Khoa
+  - Wohlberg, Brendt
   - Korobkin, Oleg
-  - Ristić, Marko
-  author_count: 7
-  year: '2026'
-  journal: The Astrophysical Journal
-  url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1003...89F/abstract
+  - Klasky, Marc
+  author_count: 4
+  year: '2027'
+  journal: Nuclear Instruments and Methods in Physics Research A
+  url: https://ui.adsabs.harvard.edu/abs/2027NIMPA109372011N/abstract
 
-- bibcode: 2026arXiv260503947F
+- bibcode: 2026arXiv261104360A
+  title: A hybrid TT/QTT discontinuous Galerkin method with fixed-matrix upwinding for three-dimensional transient multigroup
+    neutron transport
+  authors:
+  - Adak, Dibyendu
+  - Vuchkov, Radoslav
+  - Korobkin, Oleg
+  - Sariyski, Ted
+  - Alexandrov, Boian S.
+  author_count: 5
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261104360A/abstract
+
+- bibcode: 2026PhRvD.114h3018F
   title: Effects of magnetically driven shocks on nucleosynthesis and kilonovae from neutron star mergers
   authors:
   - Feng, Yuan
@@ -22,8 +34,8 @@
   - Fontes, Christopher J.
   author_count: 5
   year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260503947F/abstract
+  journal: Physical Review D
+  url: https://ui.adsabs.harvard.edu/abs/2026PhRvD.114h3018F/abstract
 
 - bibcode: 2026ApJ..1002L..24R
   title: Kilonovae and Long-duration Gamma-Ray Bursts
@@ -53,15 +65,3 @@
   year: '2026'
   journal: Physical Review Research
   url: https://ui.adsabs.harvard.edu/abs/2026PhRvR...8b3117R/abstract
-
-- bibcode: 2026arXiv260327036N
-  title: Material Identification using Multi-Modal Intrinsic Radiation and Radiography
-  authors:
-  - Nguyen, Khoa
-  - Wohlberg, Brendt
-  - Korobkin, Oleg
-  - Klasky, Marc
-  author_count: 4
-  year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260327036N/abstract

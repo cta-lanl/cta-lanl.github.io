@@ -1,3 +1,17 @@
+- bibcode: 2026NatSD..13.1346P
+  title: The FunAqua dataset of global fungal biodiversity in aquatic ecosystems
+  authors:
+  - Prins, V.
+  - Tedersoo, L.
+  - Mikryukov, V.
+  - Paiste, P.
+  - Sepp, M.
+  - Grossart, H.
+  author_count: 240
+  year: '2026'
+  journal: Nature Scientific Data
+  url: https://ui.adsabs.harvard.edu/abs/2026NatSD..13.1346P/abstract
+
 - bibcode: 2026PhLB..88040742N
   title: Quasielastic <mml:math><mml:mrow><mml:mover><mml:mrow><mml:msup><mml:mrow></mml:mrow><mml:mn>3</mml:mn></mml:msup><mml:mtext>He</mml:mtext></mml:mrow><mml:mo>-&gt;</mml:mo></mml:mover><mml:mrow><mml:mo>(</mml:mo><mml:mover><mml:mi>e</mml:mi><mml:mo>-&gt;</mml:mo></mml:mover><mml:mo>,</mml:mo><mml:msup><mml:mi>e</mml:mi><mml:mo>′</mml:mo></mml:msup><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:math>
     asymmetry in the threshold region with a longitudinally polarized target
@@ -41,20 +55,6 @@
   year: '2026'
   journal: arXiv e-prints
   url: https://ui.adsabs.harvard.edu/abs/2026arXiv260424367R/abstract
-
-- bibcode: 2026arXiv260214416C
-  title: Near-Threshold J/$ψ\to μ^+μ^-$ Photoproduction and the Gluonic Gravitational Form Factors of the Proton
-  authors:
-  - 007 Collaboration
-  - Joosten, S.
-  - Meziani, Z.-E.
-  - Prasad, S.
-  - Swartz, J.
-  - Duran, B.
-  author_count: 59
-  year: '2026'
-  journal: arXiv e-prints
-  url: https://ui.adsabs.harvard.edu/abs/2026arXiv260214416C/abstract
 
 - bibcode: 2026arXiv260214416.
   title: Near-Threshold J/$ψ\to μ^+μ^-$ Photoproduction and the Gluonic Gravitational Form Factors of the Proton

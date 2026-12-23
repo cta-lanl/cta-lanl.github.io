@@ -1,3 +1,17 @@
+- bibcode: 2026arXiv261014023T
+  title: Historical Anchors for Scientific Forecasting on Human-Aware Knowledge Graphs
+  authors:
+  - Tin Wu, Siu
+  - Barron, Ryan C.
+  - Upton Sanderbeck, Phoebe
+  - Rasmussen, Kim Ø.
+  - Tompkins, George
+  - Eren, Maksim E.
+  author_count: 6
+  year: '2026'
+  journal: arXiv e-prints
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261014023T/abstract
+
 - bibcode: 2026ApJ..1006...84J
   title: The Lifetimes of High-redshift Quasars Suggest Magnetic Disk Support
   authors:
@@ -52,14 +66,3 @@
   year: '2024'
   journal: Monthly Notices of the Royal Astronomical Society
   url: https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.2800L/abstract
-
-- bibcode: 2024ApJ...974..128U
-  title: An Estimate of the Impact of Reionization on Supermassive Black Hole Growth
-  authors:
-  - Upton Sanderbeck, Phoebe R.
-  - Johnson, Jarrett L.
-  - Marshall, Madeline A.
-  author_count: 3
-  year: '2024'
-  journal: The Astrophysical Journal
-  url: https://ui.adsabs.harvard.edu/abs/2024ApJ...974..128U/abstract

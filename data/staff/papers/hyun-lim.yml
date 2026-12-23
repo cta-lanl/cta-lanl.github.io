@@ -1,3 +1,30 @@
+- bibcode: 2027AppCB.40127370L
+  title: Angstrom-scale iridium oxide core-shell clusters with high TOF and durability for acidic oxygen evolution
+  authors:
+  - Lim, Hyun Woo
+  - Haryanto, Andi
+  - Lee, Tae Kyung
+  - Moon, Ju Hee
+  - Yan, Bingyi
+  - Yoo, Sung Jong
+  author_count: 8
+  year: '2027'
+  journal: 'Applied Catalysis B: Environmental'
+  url: https://ui.adsabs.harvard.edu/abs/2027AppCB.40127370L/abstract
+
+- bibcode: 2027BuEnv.30715476T
+  title: On the effects of realistic terrain on flow characteristics over a heterogeneous urban canopy
+  authors:
+  - Taouil, Nada
+  - Almeida, Matheus
+  - Lim, H. D.
+  - Jadidi, Mohammad
+  - Azarpeyvand, Mahdi
+  author_count: 5
+  year: '2027'
+  journal: Building and Environment
+  url: https://ui.adsabs.harvard.edu/abs/2027BuEnv.30715476T/abstract
+
 - bibcode: 2027RaPC..25014308B
   title: 'Evaluation of polytetrafluoroethylene (PTFE) thin films for low-dose passive dosimetry under mammography X-Ray irradiation:
     A proof of concept'
@@ -13,36 +40,10 @@
   journal: Radiation Physics and Chemistry
   url: https://ui.adsabs.harvard.edu/abs/2027RaPC..25014308B/abstract
 
-- bibcode: 2026JWEIA.27606545T
-  title: Experimental characterisation of atmospheric flows in the boundary layer wind tunnel facility at the University of
-    Bristol
-  authors:
-  - Taouil, Nada
-  - Lim, H. D.
-  - Azarpeyvand, Mahdi
-  author_count: 3
-  year: '2026'
-  journal: Journal of Wind Engineering and Industrial Aerodynamics
-  url: https://ui.adsabs.harvard.edu/abs/2026JWEIA.27606545T/abstract
-
-- bibcode: 2026PhRvC.114c4005A
-  title: One- and three-dimensional identical charged-kaon femtoscopic correlations in Pb-Pb collisions at <inline-formula><mml:math><mml:mrow><mml:msqrt><mml:msub><mml:mi>s</mml:mi><mml:mrow><mml:mi>N</mml:mi><mml:mi>N</mml:mi></mml:mrow></mml:msub></mml:msqrt><mml:mo>=</mml:mo><mml:mn>5.02</mml:mn><mml:mspace></mml:mspace><mml:mi>TeV</mml:mi></mml:mrow></mml:math></inline-formula>
-  authors:
-  - Abualrob, I. J.
-  - Acharya, S.
-  - Aglieri Rinella, G.
-  - Aglietta, L.
-  - Agrawal, N.
-  - Ahammed, Z.
-  author_count: 1038
-  year: '2026'
-  journal: Physical Review C
-  url: https://ui.adsabs.harvard.edu/abs/2026PhRvC.114c4005A/abstract
-
-- bibcode: 2026PhLB..88040672A
-  title: Limits on the chiral magnetic effect from the event shape engineering and participant-spectator correlation techniques
-    in Pb-Pb collisions at <mml:math><mml:mrow><mml:msqrt><mml:msub><mml:mi>s</mml:mi><mml:mtext>NN</mml:mtext></mml:msub></mml:msqrt><mml:mo>=</mml:mo><mml:mn>5.02</mml:mn></mml:mrow></mml:math>
-    TeV
+- bibcode: 2026PhRvD.114k2005A
+  title: Probing flavor effects in the QCD parton shower using <inline-formula><mml:math><mml:msup><mml:mi>D</mml:mi><mml:mn>0</mml:mn></mml:msup></mml:math></inline-formula>-tagged
+    jet angularities in proton-proton collisions at <inline-formula><mml:math><mml:mrow><mml:msqrt><mml:mrow><mml:mi>s</mml:mi></mml:mrow></mml:msqrt><mml:mo>=</mml:mo><mml:mn>5.02</mml:mn><mml:mtext>
+    </mml:mtext><mml:mtext> </mml:mtext><mml:mi>TeV</mml:mi></mml:mrow></mml:math></inline-formula>
   authors:
   - Abdallah, D. A. H.
   - Abualrob, I. J.
@@ -50,23 +51,21 @@
   - Agarwal, K.
   - Aglieri Rinella, G.
   - Aglietta, L.
-  author_count: 1008
+  author_count: 1016
   year: '2026'
-  journal: Physics Letters B
-  url: https://ui.adsabs.harvard.edu/abs/2026PhLB..88040672A/abstract
+  journal: Physical Review D
+  url: https://ui.adsabs.harvard.edu/abs/2026PhRvD.114k2005A/abstract
 
-- bibcode: 2026PhLB..88040766A
-  title: Measurement of the transverse-momentum fraction of strange hadrons from jet-like correlation structures in pp collisions
-    at <mml:math><mml:mrow><mml:msqrt><mml:mi>s</mml:mi></mml:msqrt><mml:mo>=</mml:mo><mml:mn>13</mml:mn></mml:mrow></mml:math>
-    TeV
+- bibcode: 2026PhLB..88341123A
+  title: Search for <SUP>7</SUP>Li solar axion with Li<SUB>2</SUB>MoO<SUB>4</SUB> detectors in the AMoRE-I experiment
   authors:
-  - Abdallah, D. A. H.
-  - Abualrob, I. J.
-  - Acharya, S.
-  - Agarwal, K.
-  - Aglieri Rinella, G.
-  - Aglietta, L.
-  author_count: 1011
+  - Agrawal, A.
+  - Alenkov, V. V.
+  - Aryal, P.
+  - Beyer, J.
+  - Bhandari, B.
+  - Boiko, R. S.
+  author_count: 110
   year: '2026'
   journal: Physics Letters B
-  url: https://ui.adsabs.harvard.edu/abs/2026PhLB..88040766A/abstract
+  url: https://ui.adsabs.harvard.edu/abs/2026PhLB..88341123A/abstract
