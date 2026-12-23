@@ -2,7 +2,7 @@
   university: New Mexico Institute of Mining and Technology
   role: Undergraduate
   division: Theoretical Design
-  group_code: XTD
+  group_code: XTD-DO
   focus: Nucelosynthesis, neutron stars, and supernovae
   card_image: "/students/images/2018/timothy-araujo.jpg"
 
@@ -10,7 +10,7 @@
   university: University of Michigan
   role: Graduate
   division: Theoretical Design
-  group_code: XTD
+  group_code: XTD-DO
   focus: Primdordial balck holes, progenitors of supermassive black holes, cosmology
   card_image: "/students/images/2018/william-black.jpg"
 
@@ -34,7 +34,7 @@
   university: Ohio State University
   role: Undergraduate
   division: Theoretical Design
-  group_code: XTD
+  group_code: XTD-DO
   focus: Solar calibration, stellar interior structure & evolution, stellar mass loss, helioseismology
   card_image: "/students/images/2018/ebraheem-farag.jpg"
 
@@ -50,7 +50,7 @@
   university: University of Illinois
   role: Graduate
   division: Theoretical Design
-  group_code: XTD
+  group_code: XTD-DO
   focus: Astrochemistry, Large-scale structure, and machine learning algorithms
   card_image: "/students/images/2018/alexander-gagliano.jpg"
 

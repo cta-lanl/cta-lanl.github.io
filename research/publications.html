@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Publications&mdash;Center for Theoretical Astrophysics</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/style.css" type="text/css" media="all">
+    <link rel="stylesheet" href="/css/design-system.css" type="text/css" media="all">
+    <link rel="stylesheet" href="/css/common-header.css" type="text/css" media="all">
+    <link rel="stylesheet" href="/css/publications.css" type="text/css" media="all">
+    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800" type="text/css">
+    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Montserrat:400,700" type="text/css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+    <script src="/js/apply.js"></script>
+</head>
+<body>
+    <div id="cta-header"></div>
+
+    <main class="publications-page">
+        <div class="container">
+            <h1 class="title">PUBLICATIONS</h1>
+            <p class="underline1"></p>
+            <p class="publications-lead">
+                CTA scientists are engaged in a wide variety of projects. Recent
+                publications are listed below. CTA members are encouraged to include
+                the Center for Theoretical Astrophysics affiliation in their research
+                publications, in addition to their LANL group affiliation. Please use:
+            </p>
+
+            <p class="research-citation publications-citation">
+                Center for Theoretical Astrophysics, Los Alamos National Laboratory,
+                Los Alamos, NM 87545, USA
+            </p>
+
+            <p class="publications-note">
+                The following lists may not be complete.
+            </p>
+
+            <section class="publications-block" aria-labelledby="recent-heading">
+                <h2 id="recent-heading">Recent Publications</h2>
+                <p class="underline1"></p>
+                <ul class="publication-feed" id="recent-publications">
+                    <li class="publication-empty">Loading publications&hellip;</li>
+                </ul>
+            </section>
+
+            <section class="publications-block" aria-labelledby="years-heading">
+                <h2 id="years-heading">Publications by Year</h2>
+                <p class="underline1"></p>
+                <ul class="publication-years" id="publication-years"></ul>
+            </section>
+        </div>
+    </main>
+
+    <div id="cta-contact"></div>
+    <div id="cta-footer"></div>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script>
+    (async function () {
+        const RECENT_URL = '/data/publications/recent.yml';
+        const YEARS_URL = '/data/publications/years.yml';
+
+        function text(value, fallback = '') {
+            return value === null || value === undefined || value === '' ? fallback : String(value);
+        }
+
+        function addPaper(paper, parent) {
+            const li = document.createElement('li');
+            li.className = 'publication-item';
+            const title = paper.title || paper.bibcode || '(untitled)';
+            const titleNode = document.createElement(paper.url ? 'a' : 'span');
+            titleNode.className = 'publication-title';
+            titleNode.textContent = title;
+            if (paper.url) {
+                titleNode.href = paper.url;
+                titleNode.target = '_blank';
+                titleNode.rel = 'noopener';
+            }
+            li.appendChild(titleNode);
+
+            const meta = document.createElement('p');
+            meta.className = 'publication-meta';
+            meta.textContent = [text(paper.year), text(paper.journal)].filter(Boolean).join(' · ');
+            if (meta.textContent) li.appendChild(meta);
+
+            if (Array.isArray(paper.member_names) && paper.member_names.length) {
+                const members = document.createElement('p');
+                members.className = 'publication-members';
+                members.textContent = 'CTA member' + (paper.member_names.length === 1 ? '' : 's')
+                    + ': ' + paper.member_names.join(', ');
+                li.appendChild(members);
+            }
+            parent.appendChild(li);
+        }
+
+        function renderYears(years) {
+            const root = document.getElementById('publication-years');
+            root.innerHTML = '';
+            (Array.isArray(years) ? years : []).forEach(group => {
+                const li = document.createElement('li');
+                const link = document.createElement('a');
+                link.href = `/research/publications/year.html?y=${encodeURIComponent(group.year)}`;
+                link.textContent = text(group.year, 'Unknown');
+                li.appendChild(link);
+                root.appendChild(li);
+            });
+            if (!root.children.length) root.innerHTML = '<p class="publication-empty">No publication data available.</p>';
+        }
+
+        try {
+            const recentResponse = await fetch(RECENT_URL, { cache: 'no-store' });
+            if (!recentResponse.ok) throw new Error(`Recent publications HTTP ${recentResponse.status}`);
+            const recentData = jsyaml.load(await recentResponse.text()) || [];
+            const yearsResponse = await fetch(YEARS_URL, { cache: 'no-store' });
+            const yearsData = yearsResponse.ok ? jsyaml.load(await yearsResponse.text()) || {} : {};
+            const years = Array.isArray(yearsData.years) ? yearsData.years.map(year => ({ year })) : [];
+            const recent = document.getElementById('recent-publications');
+            recent.innerHTML = '';
+            (Array.isArray(recentData) ? recentData : []).forEach(p => addPaper(p, recent));
+            if (!recent.children.length) recent.innerHTML = '<li class="publication-empty">No publication data available.</li>';
+            renderYears(years);
+        } catch (error) {
+            console.error('Unable to load publication data:', error);
+            document.getElementById('recent-publications').innerHTML =
+                '<li class="publication-empty">Publication data is temporarily unavailable.</li>';
+            document.getElementById('publication-years').innerHTML = '';
+        }
+
+        async function loadPartial(selector, url) {
+            try {
+                const response = await fetch(url);
+                const html = await response.text();
+                const element = document.querySelector(selector);
+                if (element) element.innerHTML = html;
+            } catch (error) { console.error('Error loading partial:', error); }
+        }
+        loadPartial('#cta-contact', '/partials/contact.html');
+        loadPartial('#cta-footer', '/partials/footer.html');
+    })();
+    </script>
+</body>
+</html>

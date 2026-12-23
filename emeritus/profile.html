@@ -120,21 +120,20 @@
 		const uniq = Array.from(new Set(candidates.filter(Boolean)));
 		ProfileUtils.firstReachableImage(uniq).then(url => { imgEl.src = url; });
 
-		// Rank line: Former role · Group · Tenure years
+        // Rank line: Former role · division · Tenure years
 		const rankEl = document.getElementById('profile-rank');
 		const escapeHtml = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 		const role = (person.former_role || person.role || 'Emeritus').toString().trim();
-		// Full division name only; group codes are kept in the data but never shown.
-		const groupSrc = (person.former_division && String(person.former_division).trim())
-			|| (person.division && String(person.division).trim())
-			|| '';
+        const groupSrc = (person.former_division && String(person.former_division).trim())
+            || (person.division && String(person.division).trim())
+            || '';
 		let tenure = '';
 		if (person.years_start && person.years_end) tenure = `${person.years_start}–${person.years_end}`;
 		else if (person.years_start) tenure = `${person.years_start}–?`;
 		else if (person.years_end)   tenure = `until ${person.years_end}`;
 
 		const rankParts = [role];
-		if (groupSrc) rankParts.push(groupSrc);
+        if (groupSrc) rankParts.push(groupSrc);
 		if (tenure)   rankParts.push(tenure);
 		rankEl.innerHTML = rankParts.map(escapeHtml).join(' <span class="sep">·</span> ');
 		if (!rankParts.length) rankEl.style.display = 'none';

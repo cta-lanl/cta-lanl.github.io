@@ -124,16 +124,15 @@
 		const candidates = ProfileUtils.imageCandidates(slug, person, years, IMG_ROSTER, IMG_YEARS, DEFAULT_IMG);
 		ProfileUtils.firstReachableImage(candidates).then(u => { imgEl.src = u; });
 
-		// Rank line: student_level · group · year-span
+        // Rank line: student_level · division · year-span
 		const rankEl = document.getElementById('profile-rank');
 		const escapeHtml = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 		const role = person.student_level && String(person.student_level).trim()
 			? String(person.student_level).trim()
 			: 'Student';
-		// Full division name only; group codes are kept in the data but never shown.
-		const groupSrc = (person.division && String(person.division).trim())
-			|| (latestStint && latestStint.division && String(latestStint.division).trim())
-			|| '';
+        const groupSrc = (person.division && String(person.division).trim())
+            || (latestStint && latestStint.division && String(latestStint.division).trim())
+            || '';
 		let tenure = '';
 		if (myYears.length) {
 			tenure = myYears.length > 1
@@ -141,7 +140,7 @@
 				: `${myYears[0]}`;
 		}
 		const rankParts = [role];
-		if (groupSrc) rankParts.push(groupSrc);
+        if (groupSrc) rankParts.push(groupSrc);
 		if (tenure)   rankParts.push(tenure);
 		rankEl.innerHTML = rankParts.map(escapeHtml).join(' <span class="sep">·</span> ');
 		if (!rankParts.length) rankEl.style.display = 'none';

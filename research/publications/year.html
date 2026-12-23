@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Publications by Year&mdash;Center for Theoretical Astrophysics</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/style.css" type="text/css" media="all">
+    <link rel="stylesheet" href="/css/design-system.css" type="text/css" media="all">
+    <link rel="stylesheet" href="/css/common-header.css" type="text/css" media="all">
+    <link rel="stylesheet" href="/css/publications.css" type="text/css" media="all">
+    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800" type="text/css">
+    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Montserrat:400,700" type="text/css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+    <script src="/js/apply.js"></script>
+</head>
+<body>
+    <div id="cta-header"></div>
+    <main class="publication-year-page">
+        <div class="container">
+            <p class="page-back-link"><a href="/research/publications.html">Back to Publications</a></p>
+            <h1 class="title">PUBLICATIONS OF <span id="publication-year"></span></h1>
+            <p class="underline1"></p>
+            <ul class="publication-feed" id="year-publications">
+                <li class="publication-empty">Loading publications&hellip;</li>
+            </ul>
+            <h2 class="publications-block-title">OTHER YEARS</h2>
+            <p class="underline1"></p>
+            <ul class="publication-years" id="other-years"></ul>
+        </div>
+    </main>
+    <div id="cta-contact"></div>
+    <div id="cta-footer"></div>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script>
+    (async function () {
+        const requestedYear = new URL(location.href).searchParams.get('y');
+
+        function addPaper(paper, parent) {
+            const li = document.createElement('li');
+            li.className = 'publication-item';
+            const titleNode = document.createElement(paper.url ? 'a' : 'span');
+            titleNode.className = 'publication-title';
+            titleNode.textContent = paper.title || paper.bibcode || '(untitled)';
+            if (paper.url) {
+                titleNode.href = paper.url;
+                titleNode.target = '_blank';
+                titleNode.rel = 'noopener';
+            }
+            li.appendChild(titleNode);
+            const meta = document.createElement('p');
+            meta.className = 'publication-meta';
+            meta.textContent = [paper.year, paper.journal].filter(Boolean).join(' · ');
+            if (meta.textContent) li.appendChild(meta);
+            if (Array.isArray(paper.member_names) && paper.member_names.length) {
+                const members = document.createElement('p');
+                members.className = 'publication-members';
+                members.textContent = 'CTA member' + (paper.member_names.length === 1 ? '' : 's')
+                    + ': ' + paper.member_names.join(', ');
+                li.appendChild(members);
+            }
+            parent.appendChild(li);
+        }
+
+        async function loadPartial(selector, url) {
+            try {
+                const response = await fetch(url);
+                const element = document.querySelector(selector);
+                if (element) element.innerHTML = await response.text();
+            } catch (error) { console.error('Error loading partial:', error); }
+        }
+
+        try {
+            const yearsResponse = await fetch('/data/publications/years.yml', { cache: 'no-store' });
+            if (!yearsResponse.ok) throw new Error(`Publication years HTTP ${yearsResponse.status}`);
+            const yearsData = jsyaml.load(await yearsResponse.text()) || {};
+            const years = Array.isArray(yearsData.years) ? yearsData.years : [];
+            const year = years.find(item => String(item) === String(requestedYear)) || years[0];
+            if (!year) throw new Error('No publication years available');
+            const response = await fetch(`/data/publications/years/${encodeURIComponent(year)}.yml`, { cache: 'no-store' });
+            if (!response.ok) throw new Error(`Publication year HTTP ${response.status}`);
+            const publications = jsyaml.load(await response.text()) || [];
+            document.getElementById('publication-year').textContent = year;
+            const list = document.getElementById('year-publications');
+            list.innerHTML = '';
+            (Array.isArray(publications) ? publications : []).forEach(p => addPaper(p, list));
+            if (!list.children.length) list.innerHTML = '<li class="publication-empty">No publication data available.</li>';
+
+            const otherYears = document.getElementById('other-years');
+            years.forEach(item => {
+                if (String(item) === String(year)) return;
+                const li = document.createElement('li');
+                const link = document.createElement('a');
+                link.href = `/research/publications/year.html?y=${encodeURIComponent(item)}`;
+                link.textContent = item;
+                li.appendChild(link);
+                otherYears.appendChild(li);
+            });
+        } catch (error) {
+            console.error('Unable to load publication data:', error);
+            document.getElementById('year-publications').innerHTML =
+                '<li class="publication-empty">Publication data is temporarily unavailable.</li>';
+        }
+        loadPartial('#cta-contact', '/partials/contact.html');
+        loadPartial('#cta-footer', '/partials/footer.html');
+    })();
+    </script>
+</body>
+</html>

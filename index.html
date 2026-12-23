@@ -158,7 +158,13 @@
 			<div class="collapse navbar-collapse nav-wil" id="bs-example-navbar-collapse-1">
 				<nav class="menu menu--francisco">
 					<ul class="nav navbar-nav menu__list">
-						<li class="menu__item__seven"><a href="/research/research.html" class="menu__link"><span class="menu__helper">RESEARCH</span></a></li>
+						<li class="dropdown menu__item__seven">
+							<a href="#" class="menu__link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"><span class="menu__helper">RESEARCH <span class="caret"></span></span></a>
+							<ul class="dropdown-menu menu__dropdown">
+								<li><a href="/research/topics.html">Topics</a></li>
+								<li><a href="/research/publications.html">Publications</a></li>
+							</ul>
+						</li>
 						<li class="menu__item__seven"><a href="/outreach/outreach.html" class="menu__link"><span class="menu__helper">OUTREACH</span></a></li>
 						<li class="menu__item__seven"><a href="/opportunities/opportunities.html" class="menu__link"><span class="menu__helper">OPPORTUNITIES</span></a></li>
 						<li class="menu__item__seven"><a href="/culture/culture.html" class="menu__link"><span class="menu__helper">CULTURE</span></a></li>
@@ -193,7 +199,7 @@
                         Scientists within the Center for Theoretical Astrophysics collaborate internally and externally on a broad range of topics.  Our diverse expertise and the collaborative environment we maintain allow us to tackle the most challenging problems at the forefront of theoretical and computational astrophysics.
                     </p>
                     <p class="about-p-1">
-                        With more than 50 active astrophysicists, Los Alamos National Laboratory is an exciting place to carry out astrophysical research.  Though these scientists are spread broadly among organizations at LANL, the CTA establishes a community within which we organize and share projects.  Members of the CTA also extensively collaborate with other laboratory institutions including: <a href="https://www.lanl.gov/projects/national-security-education-center/space-earth-center/index.php">The Center for Space and Earth Science</a>, <a href="https://cnls.lanl.gov/External/">The Center for Nonlinear Studies</a>, and <a href="https://www.lanl.gov/projects/national-security-education-center/information-science-technology/">The Information Science and Technology Institute</a>.
+                        With more than 50 active astrophysicists, Los Alamos National Laboratory is an exciting place to carry out astrophysical research.  Though these scientists are spread broadly among organizations at LANL, the CTA establishes a community within which we organize and share projects.  Members of the CTA also extensively collaborate with other laboratory institutions including: <a href="https://www.lanl.gov/projects/national-security-education-center/space-earth-center/index.php">The Center for Space and Earth Science</a>, <a href="https://cnls.lanl.gov/External/">The Center for Nonlinear Studies (CNLS)</a>, and <a href="https://www.lanl.gov/projects/national-security-education-center/information-science-technology/">The Information Science and Technology Institute</a>.
                     </p>
                     <p class="about-p-1">
                         Los Alamos National Laboratory is located in beautiful Northern New Mexico about a 40 minute drive northwest of Santa Fe.  The area has outstanding opportunities for the outdoor enthusiast.
@@ -213,7 +219,7 @@
 	<!-- //About -->
 
 	<!-- RESEARCH / OUTREACH / OPPORTUNITIES sections moved off the home page in Slice 0.5.
-	     Reach those via the top nav: RESEARCH → /research/research.html,
+	     Reach those via the top nav: RESEARCH → /research/topics.html,
 	     OUTREACH → /outreach/outreach.html,
 	     OPPORTUNITIES → /opportunities/opportunities.html. -->
 
@@ -435,9 +441,9 @@
 	        const roleText = person.role && String(person.role).trim()
 	            ? person.role
 	            : '';
-	        const divisionText = person.division && String(person.division).trim()
-	            ? person.division
-	            : '';
+        const divisionText = person.division && String(person.division).trim()
+            ? person.division
+            : '';
 
 	        let interestsText = '';
 	        if (Array.isArray(person.interests) && person.interests.length) {
@@ -480,7 +486,7 @@
 	                    el('h4', {}, name),
 	                    leadershipText ? el('div', { class: 'staff-leadership' }, leadershipText) : null,
 	                    roleText       ? el('div', { class: 'staff-role' }, roleText)             : null,
-	                    divisionText   ? el('div', { class: 'staff-division' }, divisionText)     : null,
+                    divisionText ? el('div', { class: 'staff-division' }, divisionText) : null,
 	                    interestsText  ? el('p', { class: 'staff-interests' }, interestsText)     : null,
 	                    emailNode
 	                ])
@@ -637,9 +643,8 @@
 	                    stint.role
 	                        ? el('span', {class:'postdoc-role'}, stint.role)
 	                        : null,
-	                    (stint.division || stint.group_code)
-	                        ? el('span', {class:'postdoc-group'},
-	                            `${stint.division || ''}${(stint.division && stint.group_code)?', ':''}${stint.group_code || ''}`)
+                    stint.division
+                        ? el('span', {class:'postdoc-group'}, stint.division)
 	                        : null,
 	                    focusText
 	                        ? el('p', {class:'postdoc-focus'}, focusText)
@@ -795,9 +800,8 @@
 	                    stint.role
 	                        ? el('span', {class:'student-role'}, stint.role)
 	                        : null,
-	                    (stint.division || stint.group_code)
-	                        ? el('span', {class:'student-group'},
-	                            `${stint.division || ''}${(stint.division && stint.group_code)?', ':''}${stint.group_code || ''}`)
+                    stint.division
+                        ? el('span', {class:'student-group'}, stint.division)
 	                        : null,
 	                    focusText
 	                        ? el('p', {class:'student-focus'}, focusText)

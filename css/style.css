@@ -2053,8 +2053,14 @@ ul.social li a.gscholar:hover {
 		width: 20%;
 		margin: 0 auto;
 	}
+	.menu__item__seven {
+		width: 100%;
+		padding: 0;
+	}
 	.menu--francisco .menu__link {
+		overflow: visible;
 		padding: 10px 0;
+		text-align: left;
 	}
     .about-grids {
         background: white;

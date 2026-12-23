@@ -1,0 +1,140 @@
+/* Publications pages */
+
+.publications-page {
+    padding: 60px 0 20px;
+}
+
+.publications-lead {
+    max-width: 850px;
+    margin: 0 auto 28px;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.publications-citation {
+    max-width: 700px;
+    margin: 0 auto 16px;
+    padding: 12px 16px;
+    border-left: 3px solid var(--color-rule);
+    font-family: 'Courier New', Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.publications-note {
+    margin: 0 auto 38px;
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.publications-block {
+    margin-top: 44px;
+}
+
+.publications-block > h2 {
+    margin-bottom: 8px;
+    color: var(--color-heading);
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.publications-block-title {
+    margin: 42px 0 8px;
+    color: var(--color-heading);
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.publication-feed {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.publication-item {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.publication-item:first-child {
+    border-top: 1px solid var(--color-border);
+}
+
+.publication-title {
+    color: var(--color-link);
+    font-size: 17px;
+    font-weight: var(--font-weight-medium);
+    line-height: 1.45;
+}
+
+.publication-title:hover {
+    color: var(--color-link-hover);
+}
+
+.publication-meta {
+    margin: 6px 0 0;
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.publication-members {
+    margin: 5px 0 0;
+    color: var(--color-text-primary);
+    font-size: 13px;
+}
+
+.publication-empty {
+    padding: 24px 0;
+    color: var(--color-text-secondary);
+}
+
+.publication-years {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.publication-years li {
+    margin: 0;
+    text-align: center;
+}
+
+.publication-years a {
+    display: block;
+    padding: 14px 10px;
+    background: var(--color-bg-accent);
+    color: var(--color-link);
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: var(--font-weight-bold);
+    text-decoration: none;
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.publication-years a:hover {
+    background: var(--color-link);
+    color: #fff;
+}
+
+.publication-year-page {
+    padding: 42px 0 20px;
+}
+
+@media (max-width: 640px) {
+    .publications-page { padding-top: 40px; }
+    .publication-title { font-size: 16px; }
+    .publications-citation { font-size: 13px; }
+}

@@ -7,6 +7,9 @@
   ads: null
   bio: null
   interests: null
+  postdoc_start_year: '2024'
+  postdoc_end_year: '2026'
+  year_joined: '2024'
 
 - slug: madeline-marshall
   display_name: Madeline Marshall
@@ -41,6 +44,9 @@
   ads: null
   bio: null
   interests: null
+  postdoc_start_year: '2025'
+  postdoc_end_year: '2026'
+  year_joined: '2025'
 
 - slug: makana-silva
   display_name: Makana Silva
@@ -68,7 +74,7 @@
   - black holes
   - QFT
   university: The Ohio State University
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   mentors:
   - Nicole Lloyd-Ronning
   - Hyun Lim
@@ -78,7 +84,6 @@
   postdoc_start_year: '2023'
   postdoc_end_year: '2026'
   year_joined: '2023'
-  recruiting_ok: true
 
 - slug: sarah-stangl
   display_name: Sarah Stangl
@@ -89,6 +94,9 @@
   ads: null
   bio: null
   interests: null
+  postdoc_start_year: '2024'
+  postdoc_end_year: '2026'
+  year_joined: '2024'
 
 - slug: alejandro-cardenas-avendano
   display_name: Alejandro Cardenas-Avendano
@@ -119,6 +127,9 @@
   ads: null
   bio: null
   interests: null
+  postdoc_start_year: '2023'
+  postdoc_end_year: '2024'
+  year_joined: '2017'
 
 - slug: carl-fields
   display_name: carl-fields
@@ -588,10 +599,102 @@
   focus: []
   papers: []
   university: Charles University, Prague
-  division: Physics Division
+  division: Physics
   group_code: null
   mentors: []
   postdoc_start_year: '2023'
   postdoc_end_year: null
   year_joined: '2024'
-  recruiting_ok: true
+
+- slug: johnny-dorigo-jones
+  display_name: Johnny Dorigo Jones
+  sort_key: jones, johnny dorigo
+  email: johnnydj@lanl.gov
+  photo: /postdocs/images/johnny-dorigo-jones.jpg
+  scholar: https://scholar.google.com/citations?user=Bxf7ckYAAAAJ&hl=en
+  ads: https://ui.adsabs.harvard.edu/user/libraries/Qy5ObqMiToaG0LCIuqLmnQ
+  bio: Johnny is a Director's Postdoctoral Fellow in the A-1 group "Computational Intelligence & Modeling." He obtained his
+    Ph.D. in Astrophysics from the University of Colorado Boulder in 2026 and his B.S. in Physics and Astrophysics from the
+    University of Michigan in 2020. Broadly, Johnny develops reliable and accessible machine learning and inference tools
+    that bridge simulations and observations to better understand galaxies and the early Universe. His PhD research focused
+    on the 21 cm cosmological signal and radio sky, and his current research focuses on how black holes and stars shape galaxy
+    environments. He also enjoys rock climbing, billiards, chess, and house/techno music.
+  interests:
+  - galaxies
+  - feedback
+  - SMBH-galaxy connection
+  - massive stars
+  - AI/ML
+  - cosmological simulations
+  - Bayesian inference
+  papers:
+  - title: 'The Wrath of KAN: Enabling Fast, Accurate, and Transparent Emulation of the Global 21 cm Cosmology Signal'
+    authors:
+    - J. Dorigo Jones
+    - B. Reyes
+    - D. Rapetti
+    - Shah Mohammad Bahauddin
+    - J. O. Burns
+    - D. W. Barker
+    author_count: 6
+    year: 2025
+    journal: The Astrophysical Journal 991 (2), 152
+    url: https://iopscience.iop.org/article/10.3847/1538-4357/adfc49
+  - title: '21cmLSTM: A Fast Memory-based Emulator of the Global 21 cm Signal with Unprecedented Accuracy'
+    authors:
+    - J. Dorigo Jones
+    - S. M. Bahauddin
+    - D. Rapetti
+    - J. Mirocha
+    - J. O. Burns
+    author_count: 5
+    year: 2024
+    journal: The Astrophysical Journal 977 (1), 19
+    url: https://iopscience.iop.org/article/10.3847/1538-4357/ad8b20
+  - title: 'Validating Posteriors Obtained by an Emulator When Jointly Fitting Mock Data of the Global 21 cm Signal and High-z Galaxy UV Luminosity Function'
+    authors:
+    - J. Dorigo Jones
+    - D. Rapetti
+    - J. Mirocha
+    - J. J. Hibbard
+    - J. O. Burns
+    - N. Bassett
+    author_count: 6
+    year: 2023
+    journal: The Astrophysical Journal 959 (1), 49
+    url: https://iopscience.iop.org/article/10.3847/1538-4357/ad003e
+  - title: 'Improving blazar redshift constraints with the edge of the Ly alpha forest: 1ES 1553+113 and implications for observations of the WHIM'
+    authors:
+    - J. Dorigo Jones
+    - S. D. Johnson
+    - Sowgat Muzahid
+    - J. Charlton
+    - H.-W. Chen
+    - A. Narayanan
+    - Sameer
+    - J. Schaye
+    - N. A. Wijers
+    author_count: 9
+    year: 2022
+    journal: Monthly Notices of the Royal Astronomical Society 509 (3), 4330-4343
+    url: https://doi.org/10.1093/mnras/stab3331
+  - title: 'Runaway OB Stars in the Small Magellanic Cloud: Dynamical versus Supernova Ejections'
+    authors:
+    - J. Dorigo Jones
+    - M. S. Oey
+    - K. Paggeot
+    - N. Castro
+    - M. Moe
+    author_count: 5
+    year: 2020
+    journal: The Astrophysical Journal 903 (1), 43
+    url: https://iopscience.iop.org/article/10.3847/1538-4357/abbc6b
+  university: University of Colorado Boulder
+  division: Analytics, Intelligence & Technology
+  group_code: null
+  mentors:
+  - Phoebe Upton Sanderbeck
+  - Jarrett L Johnson
+  postdoc_start_year: '2026'
+  postdoc_end_year: null
+  year_joined: '2026'

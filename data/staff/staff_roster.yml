@@ -26,7 +26,6 @@
   leadership: null
   university: Louisiana State University
   role: Manager
-  division: Theoretical
   focus:
   - Supernova
   - Compact Objects
@@ -72,6 +71,7 @@
     year: 2020
     journal: The Astrophysical Journal 899, 24
     url: https://arxiv.org/abs/1904.13298
+  division: National Security Education Center
   group_code: NSEC
   accepting_students: 'Yes'
   year_joined: '2010'
@@ -139,7 +139,7 @@
   university: Stanford University
   affiliation: University of New Mexico, Los Alamos
   role: Scientist
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus:
   - gamma-ray bursts
   - relativistic shocks
@@ -236,7 +236,7 @@
   - astrophysical transients
   - nuclear astrophysics
   - radiation hydrodynamics
-  group_code: T-CNLS
+  group_code: CNLS
   accepting_students: Case-by-case
   year_joined: '2010'
   recruiting_ok: true
@@ -262,7 +262,7 @@
   leadership: null
   university: University of Illinois at Urbana-Champaign
   role: Scientist
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus: null
 
 - slug: aimee-hungerford
@@ -288,7 +288,7 @@
   leadership: null
   university: University of Arizona
   role: Deputy Division Leader
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus: null
   year_joined: '2010'
 
@@ -351,7 +351,7 @@
   leadership: null
   university: Max-Planck-Institut für Astrophysik
   role: Scientist
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus: null
   group_code: CAI-1
   accepting_students: Case-by-case
@@ -455,7 +455,7 @@
   leadership: null
   university: null
   role: Scientist
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus: null
 
 - slug: jarrett-johnson
@@ -554,7 +554,7 @@
   leadership: null
   university: null
   role: Scientist
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus: null
 
 - slug: hyun-lim
@@ -577,7 +577,7 @@
   leadership: null
   university: null
   role: Scientist
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus: null
 
 - slug: chris-malone
@@ -672,7 +672,7 @@
   - University of Michigan at Ann Arbor
   - North Carolina State University
   role: Scientist
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus: null
   papers:
   - title: Full Transport Model of GW170817-Like Disk Produces a Blue Kilonova
@@ -762,7 +762,7 @@
   leadership: null
   university: Goethe University Frankfurt
   role: Scientist
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus: null
 
 - slug: greg-salvesen
@@ -829,7 +829,7 @@
   leadership: null
   university: University of Washington
   role: Scientist
-  division: Analytics, Intelligence and Technology
+  division: Analytics, Intelligence & Technology
   focus: null
 
 - slug: tim-waters
@@ -870,7 +870,7 @@
   leadership: null
   university: Louisiana State University
   role: Scientist
-  division: Computing and Artificial Intelligence
+  division: Computing & Artificial Intelligence
   focus: null
 
 - slug: suzannah-wood
@@ -970,7 +970,7 @@
   - EMP
   papers: []
   former_role: Los Alamos Laboratory Fellow, Group Leader
-  former_division: National Security Education Center and Intelligence & Space Research
+  former_division: National Security Education Center & Intelligence & Space Research
   current_position: Since 2014, also a senior scientist at Livermore
   year_joined: '1974'
   recruiting_ok: true
@@ -1267,7 +1267,7 @@
   leadership: Coordinator
   university: Charles University, Prague
   role: Postdoc
-  division: Physics Division
+  division: Physics
   focus: null
   group_code: null
   year_joined: '2024'
